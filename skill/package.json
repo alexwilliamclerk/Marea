@@ -1,0 +1,12 @@
+{
+  "name": "marea-skill",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Marea 越南外贸市场 skill 服务（零依赖，Node >= 18）",
+  "scripts": {
+    "start": "node server.js",
+    "mcp": "node mcp-stdio.js"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Marea — AI sales desk for Vietnam &amp; Malaysia</title>
+  <meta name="description" content="Marea guides merchants from the Greater Bay Area of China (and sellers from the US and Europe) into Vietnam and Malaysia with an AI advisor grounded in a local knowledge base.">
+  <meta name="theme-color" content="#f1f7fb">
+  <link rel="preload" as="image" href="assets/sea/sunset-1280.jpg" media="(max-width: 750px)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Fonts are bundled with the site (assets/fonts): open source, SIL Open Font License, no third-party requests. -->
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sea.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/dock.css">
+  <link rel="stylesheet" href="css/chat.css">
+  <link rel="stylesheet" href="css/overlays.css">
+  <link rel="stylesheet" href="css/peers.css">
+  <script>
+    // Opened straight from the folder (file://, e.g. a double-click in Explorer): the browser will not
+    // run the page's modules there, so the page would stay empty. Say how to start Marea instead.
+    if (location.protocol === 'file:') document.addEventListener('DOMContentLoaded', function () {
+      document.documentElement.className = '';
+      var link = '<a href="http://localhost:5173">http://localhost:5173</a>';
+      document.body.innerHTML = '<div style="max-width:680px;padding:40px;font:16px/1.7 sans-serif">'
+        + '<p lang="zh-CN">直接双击 HTML 文件无法运行 Marea。请双击桌面上的 Marea 图标（或 Marea 文件夹里的 start-all.bat，macOS 上是 start-all.command）启动，浏览器会自动打开；如果没有打开，请在浏览器里访问 ' + link + '。</p>'
+        + '<p lang="en">Marea does not run from an HTML file opened directly. Start it with the Marea icon on the desktop, or start-all.bat in the Marea folder (start-all.command on macOS); the browser then opens it. If it does not, go to ' + link + '.</p>'
+        + '</div>';
+    });
+    document.documentElement.classList.add('js');
+    // A refresh starts at the top of the page: the browser would otherwise put you back where you
+    // were, or at the #section in the address. Links from other pages (index.html#advisor-app,
+    // profile.html#group-compete) still land on their section.
+    (function () {
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      if (!nav) return;
+      if (nav.type !== 'reload') {
+        // Arriving with a #section: land on it once fonts and images have settled the layout.
+        if (location.hash) window.addEventListener('load', function () {
+          var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (el) el.scrollIntoView({ block: 'start', behavior: 'instant' });
+        });
+        return;
+      }
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      var top = function () { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); };
+      top();
+      document.addEventListener('DOMContentLoaded', top);
+      window.addEventListener('load', top);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Sea photo, revealed ship by ship on scroll (js/sea.js) -->
+  <div class="sea" id="sea" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="brand" href="#top" aria-label="Marea">
+        <svg class="brand__mark" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14.4 3c3.9 4.8 6.3 9.9 6.8 15.6h-6.8V3Z" fill="currentColor"/>
+          <path d="M12.3 7c-1.2 4.3-3.2 8.2-5.9 11.6h5.9V7Z" fill="currentColor" opacity=".42"/>
+          <path d="M4 22.6c2.2 1.5 4.4 1.5 6.6 0 2.2 1.5 4.5 1.5 6.8 0 2.2 1.5 4.4 1.5 6.6 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">Marea</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
+        <a href="profile.html" data-i18n="nav.profile">Product profile</a>
+        <a href="plan.html" data-i18n="nav.plan">My plan</a>
+        <a href="peers.html" data-i18n="nav.peers">Peer stories</a>
+        <a href="regions.html" data-i18n="nav.regions">Regions</a>
+        <a href="#advisor" data-i18n="nav.advisor">Advisor</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" id="lang" role="group" data-i18n-attr="aria-label:a11y.language">
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="zh" lang="zh">中文</button>
+          <button type="button" data-lang="es" lang="es">ES</button>
+        </div>
+        <div class="account" id="account"></div>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:a11y.menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <p class="eyebrow eyebrow--center" data-i18n="hero.eyebrow">AI sales desk · Vietnam &amp; Malaysia</p>
+        <h1 class="hero__title" data-i18n-html="hero.title">Sail your business<br>to <em>new shores</em>.</h1>
+        <p class="hero__lead" data-i18n="hero.lead"></p>
+
+        <div class="hero__ask">
+          <div class="hero__switch">
+            <div class="seg" data-seg="market"></div>
+            <div class="seg" data-seg="mode"></div>
+          </div>
+          <form class="askbar" id="hero-ask" autocomplete="off">
+            <span class="askbar__icon" data-icon="sparkle"></span>
+            <input class="askbar__input" type="text" name="q" enterkeyhint="send" data-i18n-attr="aria-label:hero.send">
+            <button class="askbar__send" type="submit" data-icon="arrowUp" data-i18n-attr="aria-label:hero.send"></button>
+          </form>
+          <div class="chips chips--center" id="hero-chips"></div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#markets">
+        <span data-i18n="hero.scroll">Scroll to set sail</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- Markets -->
+    <section class="section" id="markets" data-toc="nav.markets">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow" data-i18n="markets.eyebrow"></p>
+          <h2 data-i18n="markets.title"></h2>
+        </header>
+
+        <div class="market reveal">
+          <div class="market__intro">
+            <div class="seg" data-seg="market"></div>
+            <div class="market__swap" id="market-intro">
+              <h3 class="market__name"><span id="market-name"></span><em id="market-local"></em></h3>
+              <p class="market__blurb" id="market-blurb"></p>
+            </div>
+          </div>
+          <div class="panel market__facts">
+            <div class="market__facts-head">
+              <span class="label" data-i18n="markets.glance"></span>
+              <div class="seg seg--sm" data-seg="mode"></div>
+            </div>
+            <dl class="facts" id="market-facts"></dl>
+          </div>
+        </div>
+
+        <div class="panel quick reveal" id="market-quick"></div>
+      </div>
+    </section>
+
+    <!-- From the Greater Bay Area (粤港澳大湾区) to the market picked above (js/gba.js) -->
+    <section class="section home-gba" id="gba" data-toc="rail.tocGba">
+      <div class="container">
+        <div class="reveal" id="home-gba"></div>
+      </div>
+    </section>
+
+    <!-- Playbook -->
+    <section class="section" id="playbook" data-toc="nav.playbook">
+      <div class="container playbook">
+        <header class="section__head playbook__head reveal">
+          <p class="eyebrow" data-i18n="playbook.eyebrow"></p>
+          <h2 data-i18n="playbook.title"></h2>
+          <p class="section__sub" data-i18n="playbook.sub"></p>
+          <div class="playbook__switch">
+            <div class="seg" data-seg="market"></div>
+            <div class="seg" data-seg="mode"></div>
+          </div>
+        </header>
+        <ol class="steps panel reveal" id="steps"></ol>
+      </div>
+    </section>
+
+    <!-- Statement -->
+    <section class="statement">
+      <div class="container">
+        <p class="statement__text reveal" data-i18n-html="statement.text"></p>
+      </div>
+    </section>
+
+    <!-- Peer stories: real companies on a route like the one picked above (js/peers.js) -->
+    <section class="section home-peers" id="peers" data-toc="rail.tocPeers" hidden>
+      <div class="container">
+        <div class="reveal" id="home-peers"></div>
+      </div>
+    </section>
+
+    <!-- Advisor: the #advisor wrapper spans both blocks so the header marker covers them -->
+    <div id="advisor" data-toc="rail.tocAdvisor">
+    <!-- Block 1: what the advisor does -->
+    <section class="section">
+      <div class="container">
+        <header class="section__head section__head--center reveal">
+          <p class="eyebrow eyebrow--center" data-i18n="advisor.eyebrow"></p>
+          <h2 data-i18n="advisor.title"></h2>
+          <p class="section__sub" data-i18n="advisor.sub"></p>
+        </header>
+        <div class="features panel reveal" id="features"></div>
+      </div>
+    </section>
+
+    <!-- Block 2: the console, on its own -->
+    <section class="section">
+      <div class="container">
+        <div class="advisor panel reveal" id="advisor-app">
+          <aside class="advisor__side">
+            <div class="advisor__group">
+              <p class="label" data-i18n="advisor.context"></p>
+              <div class="seg seg--block" data-seg="market"></div>
+              <div class="seg seg--block" data-seg="mode"></div>
+              <label class="select">
+                <span data-i18n="ctx.origin"></span>
+                <select id="origin-select"></select>
+              </label>
+            </div>
+            <div class="advisor__group advisor__group--grow">
+              <p class="label" data-i18n="advisor.scenarios"></p>
+              <div class="presets" id="presets"></div>
+            </div>
+            <button class="btn btn--ghost btn--sm" id="new-chat" type="button">
+              <span data-icon="plus"></span><span data-i18n="advisor.newChat"></span>
+            </button>
+          </aside>
+
+          <div class="advisor__main">
+            <div class="advisor__bar">
+              <span class="kb" id="advisor-kb"><i aria-hidden="true"></i><span></span></span>
+              <div class="advisor__bar-end">
+                <!-- Which model answers: the server's own, or the visitor's key (js/llmkeys.js) -->
+                <button class="modelchip" id="model-chip" type="button"></button>
+                <span class="badge" id="demo-badge" hidden data-i18n="advisor.demo" data-i18n-attr="title:advisor.demoHint"></span>
+              </div>
+            </div>
+            <div class="chat" id="advisor-chat" tabindex="0" role="log" aria-live="polite"></div>
+            <form class="composer" id="advisor-form">
+              <textarea id="advisor-input" rows="1" enterkeyhint="send" data-i18n-attr="placeholder:advisor.placeholder;aria-label:advisor.placeholder"></textarea>
+              <button class="composer__send" id="advisor-send" type="submit" data-i18n-attr="aria-label:advisor.send"></button>
+            </form>
+            <p class="fineprint fineprint--center" data-i18n="advisor.disclaimer"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+  </main>
+
+  <div class="finale">
+    <!-- Closing -->
+    <section class="cta">
+      <div class="container">
+        <h2 class="cta__title reveal" data-i18n-html="cta.title"></h2>
+        <div class="cta__actions reveal">
+          <button class="btn btn--primary btn--lg" type="button" data-auth="register" data-i18n="cta.primary"></button>
+          <a class="btn btn--ghost btn--lg" href="#advisor-app" data-i18n="cta.secondary"></a>
+        </div>
+      </div>
+    </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Marea</span>
+        <span data-i18n="footer.tagline"></span>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#markets" data-i18n="nav.markets"></a>
+        <a href="#playbook" data-i18n="nav.playbook"></a>
+        <a href="#advisor" data-i18n="nav.advisor"></a>
+        <a href="regions.html" data-i18n="nav.regions"></a>
+        <a href="peers.html" data-i18n="nav.peers"></a>
+        <a href="profile.html" data-i18n="nav.profile"></a>
+        <a href="plan.html" data-i18n="nav.plan"></a>
+      </nav>
+      <div class="footer__meta">
+        <span data-i18n="footer.rights"></span>
+        <a href="https://www.pexels.com/photo/silhouette-of-boats-on-sea-4115449/" target="_blank" rel="noopener noreferrer">Photo: Tom Fisk / Pexels</a>
+      </div>
+    </div>
+  </footer>
+  </div>
+
+  <div id="support-root"></div>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

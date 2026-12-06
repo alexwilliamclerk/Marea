@@ -1,0 +1,270 @@
+/* Regional overview: the province map, its side panel and the policy list. */
+
+.atlas-page { padding: clamp(108px, 13vh, 150px) 0 72px; }
+.atlas-head { display: grid; gap: 18px; justify-items: start; margin-bottom: clamp(28px, 4vh, 44px); }
+.atlas-head h1 { font-size: clamp(38px, 4.8vw, 68px); }
+:lang(zh) .atlas-head h1 { font-size: clamp(32px, 4vw, 54px); }
+
+.atlas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; align-items: start; }
+
+/* ───────── Map stage ───────── */
+.atlas__stage {
+  position: sticky; top: 88px;
+  height: clamp(540px, calc(100svh - 112px), 900px);
+  overflow: hidden;
+}
+/* 0,2,0 so the inner-page panel surface (base.css) does not replace the sea */
+.page-regions .atlas__stage {
+  background:
+    radial-gradient(90% 60% at 78% 30%, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 70%),
+    linear-gradient(160deg, #eef5fa 0%, #e3eef6 55%, #d9e8f2 100%);
+}
+.atlas__bar { position: absolute; z-index: 3; top: 16px; left: 16px; right: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; }
+.atlas__bar > * { pointer-events: auto; }
+.atlas__bar .seg { background: rgba(255, 255, 255, 0.72); }
+.atlas__back { background: rgba(255, 255, 255, 0.86); }
+.atlas__back-icon { transform: rotate(180deg); }
+.atlas__back-icon svg { width: 15px; height: 15px; }
+.atlas__map { position: absolute; inset: 62px 14px 14px; }
+
+.vnmap { display: block; width: 100%; height: 100%; overflow: visible; }
+.vnmap__land { filter: drop-shadow(0 10px 14px rgba(18, 62, 104, 0.16)); }
+.vnmap__p {
+  fill: #e6eaee;   /* starting colour, so the first fade-in starts pale, not black */
+  stroke: #fff; stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke;
+  cursor: pointer; outline: none; transition: fill 0.5s var(--ease), opacity 0.5s var(--ease);
+}
+.vnmap__p.is-dim { opacity: 0.34; }
+.vnmap__p.is-selected { fill: #fcfdfe; cursor: default; }
+/* Stand-in dots for regions too small to point at; gone once zoomed in. */
+.vnmap__pin { stroke-width: 1.5; }
+.vnmap__pin.is-hover { stroke: var(--ink); }
+.vnmap.is-zoomed .vnmap__pins { display: none; }
+.vnmap__line { fill: none; pointer-events: none; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.vnmap__line--hover { stroke: var(--ink); stroke-width: 1.6; }
+.vnmap__line--selected { stroke: var(--accent); stroke-width: 2; }
+.vnmap__p:focus-visible { stroke: var(--ink); stroke-width: 2.2; }
+
+/* Inside the selected province */
+.vnmap__detail, .vnmap__marks { pointer-events: none; }
+.vnmap__detail { opacity: 0; transition: opacity 0.5s ease; }
+.vnmap.is-zoomed .vnmap__detail { opacity: 1; transition-delay: 0.55s; }
+.vnmap__detail path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.vnmap__river { stroke: #7fb4d8; stroke-width: 2.2; }
+.vnmap__road--minor { stroke: #c3cbd6; stroke-width: 1; }
+.vnmap__road--major { stroke: #8f9bad; stroke-width: 1.7; }
+.vnmap__rail { stroke: #2c3a4f; stroke-width: 1.5; }   /* same look as the overview railway layer */
+.vnmap__inner { stroke: var(--accent); stroke-width: 1; stroke-dasharray: 1 4; opacity: 0.75; }
+.vnmap__marks { opacity: 0; }
+.vnmap__marks.is-in { opacity: 1; transition: opacity 0.45s ease; }
+.vnmap__city { fill: var(--ink); stroke: #fff; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.vnmap__port { fill: var(--accent); stroke: #fff; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.vnmap__airport { fill: var(--coral); stroke: #fff; stroke-width: 1; vector-effect: non-scaling-stroke; paint-order: stroke; }
+.vnmap__label { font-family: var(--sans); font-weight: 600; fill: var(--ink); stroke: rgba(252, 253, 254, 0.92); stroke-width: 3; vector-effect: non-scaling-stroke; paint-order: stroke; stroke-linejoin: round; }
+.vnmap__label--minor { font-weight: 500; fill: var(--ink-2); }
+.vnmap__former { font-family: var(--sans); font-weight: 600; letter-spacing: 0.04em; fill: var(--accent); opacity: 0.62; }
+
+/* Legends */
+.atlas__legend, .atlas__key {
+  position: absolute; z-index: 2; left: 16px;
+  padding: 12px 14px; border-radius: 14px; background: rgba(255, 255, 255, 0.82);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  box-shadow: 0 0 0 1px rgba(20, 35, 58, 0.05);
+  font-size: 12px; line-height: 1.3; color: var(--ink-2);
+}
+.atlas__legend-title { margin-bottom: 8px; font-weight: 600; color: var(--ink); }
+.atlas__legend-row { display: flex; align-items: center; gap: 8px; padding: 2px 0; font-variant-numeric: tabular-nums; }
+.atlas__legend-row i { flex: none; width: 16px; height: 10px; border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(20, 35, 58, 0.08); }
+/* The S-shaped country leaves open water at mid-left; a zoomed province sits in the middle, so its key takes a corner. */
+.atlas__legend { top: 47%; }
+.atlas__key { bottom: 16px; display: grid; gap: 6px; margin: 0; }
+.atlas__key li { display: flex; align-items: center; gap: 9px; }
+.atlas__key svg { flex: none; width: 22px; height: 12px; overflow: visible; }
+
+.atlas__hint { position: absolute; z-index: 2; right: 16px; bottom: 16px; max-width: 46%; margin: 0; font-size: 12.5px; line-height: 1.45; text-align: right; color: var(--ink-3); }
+
+/* Hover card */
+.atlas__tip {
+  position: absolute; z-index: 4; top: 0; left: 0; width: 268px; padding: 14px 16px 13px;
+  border-radius: 16px; background: rgba(255, 255, 255, 0.96); box-shadow: var(--shadow-pop);
+  pointer-events: none; font-size: 13px; line-height: 1.45; color: var(--ink-2);
+}
+.tip__name { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 9px; font-size: 16px; font-weight: 600; color: var(--ink); }
+.tip__name small { font-size: 12px; font-weight: 500; color: var(--ink-3); white-space: nowrap; }
+.tip__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.tip__stats dt { font-size: 11.5px; color: var(--ink-3); }
+.tip__stats dd { font-size: 15px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+.tip__row { margin-top: 9px; }
+.tip__row b { display: block; margin-bottom: 2px; font-size: 11.5px; font-weight: 500; color: var(--ink-3); }
+.tip__row span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; color: var(--ink); }
+.tip__cta { margin-top: 10px; font-size: 12px; color: var(--accent); }
+
+/* ───────── Side panel ───────── */
+.atlas__side { padding: 26px 28px 24px; min-height: 540px; }
+.side__eyebrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.side__title { font-family: var(--serif); font-weight: 400; font-size: clamp(34px, 3.4vw, 50px); line-height: 1.05; letter-spacing: -0.012em; }
+:lang(zh) .side__title { font-family: var(--serif-zh); font-weight: 600; font-size: clamp(30px, 3vw, 42px); letter-spacing: 0.02em; line-height: 1.2; }
+.side__native { margin-top: 6px; font-family: "Noto Serif", serif; font-style: italic; font-size: 16px; color: var(--accent); }
+.side__lead { margin-top: 12px; font-size: 15px; line-height: 1.65; color: var(--ink-2); }
+
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; margin-top: 20px; border-top: 1px solid var(--line); }
+.stats > div { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.stats dt { font-size: 12.5px; color: var(--ink-3); }
+.stats dd { margin-top: 3px; font-size: 22px; font-weight: 600; letter-spacing: -0.01em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.stats dd small { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 400; letter-spacing: 0; color: var(--ink-3); }
+.stats dd.is-empty { font-size: 15px; font-weight: 400; color: var(--ink-4); }
+
+.side__block { margin-top: 20px; }
+.side__block > .label { display: block; margin-bottom: 9px; }
+.side__block p { font-size: 15px; line-height: 1.65; color: var(--ink); }
+.side__block p + p { margin-top: 8px; }
+.side__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+
+/* Ranked list (also the table view of the map) */
+.rank { margin-top: 18px; border-top: 1px solid var(--line); }
+.rank__row {
+  display: grid; grid-template-columns: 26px minmax(0, 1fr) minmax(48px, 0.7fr) 9.2em; align-items: center; gap: 12px;
+  width: 100%; padding: 9px 6px; border-bottom: 1px solid var(--line); border-radius: 8px; text-align: left;
+  font-size: 14.5px; color: var(--ink); transition: background 0.15s;
+}
+.rank__row:hover, .rank__row.is-hot { background: rgba(29, 91, 134, 0.07); }
+.rank__n { font-size: 12.5px; color: var(--ink-4); font-variant-numeric: tabular-nums; }
+.rank__name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rank__bar { height: 6px; border-radius: 3px; background: rgba(20, 35, 58, 0.06); overflow: hidden; }
+.rank__bar i { display: block; height: 100%; border-radius: 3px; background: #467fa6; }
+.rank__value { font-variant-numeric: tabular-nums; color: var(--ink-2); white-space: nowrap; text-align: right; }
+.rank__value.is-empty { color: var(--ink-4); }
+
+/* ───────── Nationwide policy changes ───────── */
+.atlas-policies { margin-top: clamp(64px, 10vh, 120px); }
+.atlas-policies__head { display: grid; gap: 16px; margin-bottom: 28px; }
+.atlas-policies__head h2 { font-size: clamp(30px, 3.6vw, 50px); max-width: 16em; }
+:lang(zh) .atlas-policies__head h2 { font-size: clamp(26px, 3vw, 40px); }
+.policygroups { display: grid; gap: 18px; }
+.policygroup { padding: 22px 30px 8px; }
+.policygroup__head { display: flex; align-items: center; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.policygroup__head h3 { font-size: 15px; font-weight: 600; letter-spacing: 0.02em; color: var(--ink); }
+.policygroup__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.policygroup--upcoming .policygroup__dot { background: var(--coral); box-shadow: 0 0 0 4px rgba(191, 81, 57, 0.14); }
+.policygroup__count { margin-left: auto; font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.policygroup__empty { padding: 18px 0 16px; font-size: 14.5px; color: var(--ink-3); }
+.page-regions .policygroup--upcoming { background: linear-gradient(180deg, rgba(255, 250, 246, 0.9), rgba(255, 246, 240, 0.84)); }
+.policies li { display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 24px; padding: 20px 0; border-top: 1px solid var(--line); }
+.policies li:first-child { border-top: 0; }
+.policies__when { display: grid; gap: 4px; align-content: start; }
+.policies__countdown { font-size: 12.5px; color: var(--coral); }
+.policygroup--upcoming .policies time { color: var(--coral); }
+.policies time { padding-top: 2px; font-size: 13.5px; font-weight: 600; color: var(--accent); font-variant-numeric: tabular-nums; }
+.policies h3 { font-size: 16.5px; font-weight: 600; line-height: 1.4; color: var(--ink); }
+.policies p { margin-top: 5px; font-size: 15px; line-height: 1.65; color: var(--ink-2); }
+.policies a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Small print over the port photo gets its own pale backing to stay readable. */
+.atlas-sources { margin-top: 26px; max-width: 880px; width: fit-content; padding: 10px 16px; border-radius: 12px; line-height: 1.7; color: var(--ink-2); background: rgba(251, 252, 253, 0.82); }
+.atlas-sources a { text-decoration: underline; text-underline-offset: 3px; }
+
+.atlas-head .seg { margin-top: 6px; }
+.side__statsnote { margin-top: 12px; }
+
+/* A wide country (Malaysia): map across the full width, panel underneath. */
+.atlas--wide { grid-template-columns: 1fr; }
+.atlas--wide .atlas__stage { position: relative; top: 0; height: clamp(380px, 48svh, 540px); }
+.atlas--wide .atlas__legend { top: 66px; left: 38%; }
+.atlas--wide .atlas__side { min-height: 0; }
+.atlas--wide .rank { columns: 2; column-gap: 40px; }
+.atlas--wide .rank__row { break-inside: avoid; }
+.atlas--wide .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+@media (max-width: 960px) {
+  .atlas { grid-template-columns: 1fr; }
+  .atlas__stage { position: relative; top: 0; height: min(78svh, 680px); }
+  .atlas__side { min-height: 0; }
+}
+@media (max-width: 560px) {
+  .atlas-page { padding-top: 96px; }
+  .atlas__stage { height: min(74svh, 600px); }
+  .atlas__side { padding: 22px 20px 20px; }
+  .atlas__hint { display: none; }
+  .atlas__tip { display: none; }
+  .policygroup { padding: 18px 20px 4px; }
+  .policies li { grid-template-columns: 1fr; gap: 6px; padding: 16px 0; }
+  .policies__when { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+  .rank__row { grid-template-columns: 22px minmax(0, 1fr) auto; }
+  .atlas__legend { top: 54%; left: 12px; padding: 9px 11px; font-size: 11px; }
+  .rank__bar { display: none; }
+  /* The symbol key becomes a thin strip along the bottom, clear of the map. */
+  .atlas__key { display: flex; flex-wrap: wrap; gap: 4px 12px; left: 10px; right: 10px; bottom: 10px; padding: 7px 10px; font-size: 11px; }
+  .atlas__key li { gap: 5px; }
+  .atlas__key svg { width: 16px; }
+  .atlas__map { bottom: 62px; }
+  .atlas--wide .atlas__stage { height: 340px; }
+  .atlas--wide .atlas__legend { top: auto; bottom: 12px; left: 12px; }
+  .atlas--wide .atlas__legend .atlas__legend-row { display: inline-flex; margin-right: 8px; }
+  .atlas--wide .rank { columns: 1; }
+  .atlas--wide .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+  .atlas--wide .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ───────── Transport layers on the overview (railways, airports, ports) ───────── */
+.vnmap__transport { transition: opacity 0.35s ease; }
+.vnmap.is-zoomed .vnmap__transport { opacity: 0; pointer-events: none; }
+.vnmap__trail-casing, .vnmap__trail { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
+.vnmap__trail-casing { stroke: rgba(255, 255, 255, 0.9); stroke-width: 3.6; }
+.vnmap__trail { stroke: #2c3a4f; stroke-width: 1.5; }
+.vnmap__tmark { cursor: pointer; }
+.vnmap__hit { fill: transparent; }
+.vnmap__tmark:hover .vnmap__port, .vnmap__tmark:hover .vnmap__airport { stroke: var(--ink); }
+.vnmap.hide-rail .vnmap__layer--rail,
+.vnmap.hide-airport .vnmap__layer--airport,
+.vnmap.hide-port .vnmap__layer--port { display: none; }
+
+/* Layer switches in the map's top bar; each chip shows its own symbol, so it is the legend too. */
+.atlas__layers { display: flex; flex-wrap: wrap; gap: 6px; }
+.atlas__layer {
+  display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 11px 0 9px;
+  border-radius: 999px; border: 1px solid var(--line-strong); background: rgba(255, 255, 255, 0.72);
+  font-size: 12.5px; font-weight: 500; color: var(--ink-3); transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+.atlas__layer svg { width: 18px; height: 12px; flex: none; overflow: visible; opacity: 0.35; transition: opacity 0.2s; }
+.atlas__layer[aria-pressed="true"] { background: #fff; color: var(--ink); border-color: rgba(20, 35, 58, 0.16); }
+.atlas__layer[aria-pressed="true"] svg { opacity: 1; }
+.atlas__layer:hover { color: var(--ink); }
+.atlas__bar-left { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+
+/* Hover card for a port or an airport */
+.tip--mark { width: auto; max-width: 260px; }
+.tip--mark .tip__name { margin-bottom: 2px; }
+.tip__where { color: var(--ink-3); }
+@media (max-width: 720px) {
+  .atlas__layer { height: 28px; padding: 0 9px 0 7px; font-size: 12px; white-space: nowrap; }
+  /* Narrow screens: the switches take one scrollable row under the metric switch. (The map's
+     top follows the bar's height; regions.js sets it.) */
+  .atlas__bar-left { flex-wrap: nowrap; flex-direction: column; align-items: flex-start; min-width: 0; max-width: 100%; }
+  .atlas__layers { flex-wrap: nowrap; overflow-x: auto; max-width: calc(100vw - 72px); scrollbar-width: none; }
+  .atlas__layers::-webkit-scrollbar { display: none; }
+}
+
+/* Short screens (Windows laptops at 125–150% scaling): the pinned map, with its legend at the bottom,
+   fits under the top bar instead of running 40–70px past the bottom edge. */
+@media (min-width: 961px) and (max-height: 760px) {
+  .atlas__stage { top: 80px; height: clamp(380px, calc(100svh - 96px), 900px); }
+  .atlas__side { min-height: 380px; }
+  /* Zoomed: the symbol key becomes one wrapped strip along the bottom, and the map stops above it.
+     The map box stays the same size zoomed or not, so the fly-in is not refitted mid-flight. */
+  .atlas:not(.atlas--wide) .atlas__map { bottom: 60px; }
+  .atlas:not(.atlas--wide) .atlas__key { display: flex; flex-wrap: wrap; gap: 4px 12px; left: 12px; right: 12px; bottom: 10px; padding: 7px 10px; font-size: 11.5px; }
+  .atlas:not(.atlas--wide) .atlas__key li { gap: 5px; }
+  .atlas:not(.atlas--wide) .atlas__key svg { width: 16px; }
+  .atlas:not(.atlas--wide) .atlas__hint { bottom: 12px; max-width: 60%; }
+  .atlas:not(.atlas--wide) .atlas__key:not([hidden]) ~ .atlas__hint { display: none; }
+  .tip__row span { -webkit-line-clamp: 2; }
+  .tip__row + .tip__row { display: none; }   /* the policy line; the side panel shows it on click */
+}
+
+/* Map narrower than ~550px (1280 with the full sidebar, 1093 without): the hover card is at most half the map
+   wide, so it fits beside the pointer instead of on top of the province. Wider screens keep 268px. */
+@media (min-width: 961px) and (max-width: 1432px) {
+  .atlas__tip:not(.tip--mark) { width: min(268px, calc(50% - 40px)); }
+}

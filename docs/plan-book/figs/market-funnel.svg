@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 444" width="658" height="444">
+<path d="M12.0 80 L268.0 80 L240.0 140 L40.0 140Z" fill="#eaf3f9"/>
+<path d="M134 107.0 l6 6 l6 -6" fill="none" stroke="#2a76ad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="260.0" y1="110.0" x2="304" y2="110.0" stroke="#c3d3e0" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M48.0 224 L232.0 224 L210.0 284 L70.0 284Z" fill="#eaf3f9"/>
+<path d="M134 251.0 l6 6 l6 -6" fill="none" stroke="#2a76ad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="227.0" y1="254.0" x2="304" y2="254.0" stroke="#c3d3e0" stroke-width="1" stroke-dasharray="2 3"/>
+<rect x="0.0" y="0" width="280" height="76" fill="#0e2a44" rx="10"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="140" y="51" text-anchor="middle" fill="#ffffff" font-size="14"><tspan fill="#c5d8e8">超过</tspan><tspan dx="5" font-family="Georgia, serif" font-size="38">78</tspan><tspan dx="5" font-weight="500">万家</tspan></text>
+<rect x="36.0" y="144" width="208" height="76" fill="#1d5b86" rx="10"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="140" y="195" text-anchor="middle" fill="#ffffff" font-size="14"><tspan fill="#c5d8e8">约</tspan><tspan dx="5" font-family="Georgia, serif" font-size="38">6</tspan><tspan dx="5" font-weight="500">万家</tspan></text>
+<rect x="66.0" y="288" width="148" height="76" fill="#2a76ad" rx="10"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="140" y="339" text-anchor="middle" fill="#ffffff" font-size="14"><tspan fill="#c5d8e8">约</tspan><tspan dx="5" font-family="Georgia, serif" font-size="38">1.3</tspan><tspan dx="5" font-weight="500">万家</tspan></text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="33" font-size="15" fill="#14233a" font-weight="600">全部外贸主体</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="54" font-size="12" fill="#6a798f">2025 年全国有进出口记录的经营主体</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="177" font-size="15" fill="#14233a" font-weight="600">与越南、马来西亚直接相关</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="198" font-size="12" fill="#6a798f">全国外贸企业，按贸易额占比保守折算</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="321" font-size="15" fill="#14233a" font-weight="600">首期市场：广东</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="342" font-size="12" fill="#6a798f">广东外贸企业，同一折算方法</text>
+<rect x="304" y="84" width="354" height="52" fill="#f4f7fa" rx="10"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="107" font-size="12" fill="#1d5b86"><tspan font-family="Georgia, serif" font-size="17" fill="#14233a">78</tspan><tspan dx="3" fill="#3b4b62"> 万家</tspan></text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="124" font-size="10.5" fill="#6a798f">全部外贸主体</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="107" font-size="12" fill="#1d5b86"><tspan fill="#6a798f" font-size="14">×</tspan><tspan dx="5" font-family="Georgia, serif" font-size="17" fill="#1d5b86">16.6%</tspan></text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="124" font-size="10.5" fill="#6a798f">东盟占外贸比重</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="510" y="107" font-size="12" fill="#1d5b86"><tspan fill="#6a798f" font-size="14">×</tspan><tspan dx="5" font-family="Georgia, serif" font-size="17" fill="#1d5b86">46.5%</tspan></text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="510" y="124" font-size="10.5" fill="#6a798f">越马占中国—东盟贸易比重</text>
+<rect x="304" y="228" width="354" height="52" fill="#f4f7fa" rx="10"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="251" font-size="12" fill="#1d5b86"><tspan font-family="Georgia, serif" font-size="17" fill="#14233a">17.2</tspan><tspan dx="3" fill="#3b4b62"> 万家</tspan></text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="320" y="268" font-size="10.5" fill="#6a798f">广东外贸企业</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="251" font-size="12" fill="#1d5b86"><tspan fill="#6a798f" font-size="14">×</tspan><tspan dx="5" font-family="Georgia, serif" font-size="17" fill="#1d5b86">16.1%</tspan></text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="268" font-size="10.5" fill="#6a798f">东盟占广东外贸</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="510" y="251" font-size="12" fill="#1d5b86"><tspan fill="#6a798f" font-size="14">×</tspan><tspan dx="5" fill="#3b4b62" font-size="12">约 </tspan><tspan font-family="Georgia, serif" font-size="17" fill="#1d5b86">48%</tspan></text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="510" y="268" font-size="10.5" fill="#6a798f">越马占广东—东盟贸易</text>
+<rect x="0.5" y="388.5" width="657" height="55" fill="#fbf3e8" rx="10" stroke="#c8873a" stroke-width="1" stroke-dasharray="4 3"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="20" y="412" font-size="13" fill="#c8873a" font-weight="600">未计入</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="20" y="430" font-size="10.5" fill="#9a6a2c">这个折算偏保守</text>
+<line x1="120" y1="400" x2="120" y2="432" stroke="#ecd3b0" stroke-width="1"/>
+<circle cx="142" cy="416" r="2.5" fill="#c8873a"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="153" y="420.5" font-size="12.5" fill="#14233a" font-weight="500">还没出口、正在考虑的企业</text>
+<circle cx="382" cy="416" r="2.5" fill="#c8873a"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="393" y="420.5" font-size="12.5" fill="#14233a" font-weight="500">跨境电商卖家</text>
+</svg>

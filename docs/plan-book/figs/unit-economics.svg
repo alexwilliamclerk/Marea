@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 338" width="658" height="338" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" role="img">
+<rect x="0" y="0" width="118" height="22" fill="#eaf3f9" rx="11"/>
+<text x="59" y="15.2" font-size="11" fill="#1d5b86" font-weight="500" text-anchor="middle">2028 年 · 基准情景</text>
+<rect x="572.5" y="5.5" width="12" height="12" fill="#fbf3e8" rx="3"/>
+<text x="658" y="15.4" font-size="11" fill="#3b4b62" text-anchor="end">假设，待验证</text>
+<rect x="0.5" y="40.5" width="126" height="111" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text x="16" y="70" font-size="11.5" fill="#6a798f">当年新增档案</text>
+<text x="16" y="112" font-size="32" fill="#14233a" font-family="Baskerville, Baskervville, Georgia, serif">12,000</text>
+<text x="16" y="135" font-size="12" fill="#3b4b62">份</text>
+<rect x="177.5" y="40.5" width="126" height="111" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text x="193" y="70" font-size="11.5" fill="#6a798f">服务需求</text>
+<text x="193" y="112" font-size="32" fill="#14233a" font-family="Baskerville, Baskervville, Georgia, serif">1,200</text>
+<text x="193" y="135" font-size="12" fill="#3b4b62">条</text>
+<rect x="354.5" y="40.5" width="126" height="111" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text x="370" y="70" font-size="11.5" fill="#6a798f">撮合成交</text>
+<text x="370" y="112" font-size="32" fill="#14233a" font-family="Baskerville, Baskervville, Georgia, serif">300</text>
+<text x="370" y="135" font-size="12" fill="#3b4b62">单</text>
+<rect x="531" y="40" width="127" height="112" fill="#0e2a44" rx="12"/>
+<text x="547" y="70" font-size="11.5" fill="#b7cbdd">撮合收入</text>
+<text x="547" y="112" font-size="32" fill="#ffffff" font-family="Baskerville, Baskervville, Georgia, serif">45</text>
+<text x="547" y="135" font-size="12" fill="#b7cbdd">万元</text>
+<line x1="135" y1="96" x2="168" y2="96" stroke="#6a798f" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M163,92 L169,96 L163,100" fill="none" stroke="#6a798f" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="152" y1="103" x2="152" y2="178" stroke="#c8873a" stroke-width="1"/>
+<circle cx="152" cy="96" r="4" fill="#c8873a" stroke="#ffffff" stroke-width="2"/>
+<rect x="70" y="178" width="164" height="58" fill="#fbf3e8" rx="10"/>
+<text x="152" y="200" font-size="10.5" fill="#3b4b62" text-anchor="middle">每 100 份档案产生的服务需求</text>
+<text x="152" y="222" font-size="15" fill="#14233a" font-weight="600" text-anchor="middle">10 条</text>
+<line x1="312" y1="96" x2="345" y2="96" stroke="#6a798f" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M340,92 L346,96 L340,100" fill="none" stroke="#6a798f" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="329" y1="103" x2="329" y2="178" stroke="#c8873a" stroke-width="1"/>
+<circle cx="329" cy="96" r="4" fill="#c8873a" stroke="#ffffff" stroke-width="2"/>
+<rect x="247" y="178" width="164" height="58" fill="#fbf3e8" rx="10"/>
+<text x="329" y="200" font-size="10.5" fill="#3b4b62" text-anchor="middle">需求到成交</text>
+<text x="329" y="222" font-size="15" fill="#14233a" font-weight="600" text-anchor="middle">25%</text>
+<line x1="489" y1="96" x2="522" y2="96" stroke="#6a798f" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M517,92 L523,96 L517,100" fill="none" stroke="#6a798f" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="506" y1="103" x2="506" y2="178" stroke="#c8873a" stroke-width="1"/>
+<circle cx="506" cy="96" r="4" fill="#c8873a" stroke="#ffffff" stroke-width="2"/>
+<rect x="424" y="178" width="164" height="58" fill="#fbf3e8" rx="10"/>
+<text x="506" y="200" font-size="10.5" fill="#3b4b62" text-anchor="middle">平均服务金额 × 佣金</text>
+<text x="506" y="222" font-size="15" fill="#14233a" font-weight="600" text-anchor="middle">1.5 万元 × 10%</text>
+<rect x="0" y="262" width="658" height="76" fill="#f4f7fa" rx="12"/>
+<text x="22" y="294" font-size="11.5" fill="#14233a" font-weight="600">最敏感的假设 · 服务需求率</text>
+<text x="22" y="314" font-size="10.5" fill="#6a798f">每 100 份档案的服务需求 → 2028 年撮合收入</text>
+<line x1="292.5" y1="278" x2="292.5" y2="322" stroke="#dfe5ec" stroke-width="1"/>
+<text x="316" y="293.5" font-size="11.5" fill="#3b4b62">10 条</text>
+<path d="M360,282 H556 Q560,282 560,286 V293 Q560,297 556,297 H360 Z" fill="#1d5b86"/>
+<text x="568" y="294" font-size="12.5" fill="#14233a" font-weight="600">45 万元</text>
+<text x="316" y="317.5" font-size="11.5" fill="#3b4b62">5 条</text>
+<path d="M360,306 H456 Q460,306 460,310 V317 Q460,321 456,321 H360 Z" fill="#86b7da"/>
+<text x="468" y="318" font-size="12.5" fill="#14233a" font-weight="600">22.5 万元</text>
+<line x1="359.500" y1="277" x2="359.500" y2="326" stroke="#c3ccd7" stroke-width="1"/>
+</svg>

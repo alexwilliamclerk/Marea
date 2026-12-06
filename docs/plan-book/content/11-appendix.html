@@ -1,0 +1,45 @@
+<section class="chapter" id="app" data-num="附录" data-title="验证状态与数据来源">
+
+<p class="lead">产品功能已经过测试，商业假设还没有；下面分开列出。</p>
+
+<h2 id="app-1"><span class="n">A</span>已经验证的</h2>
+
+<table class="t verified" data-caption="已经验证的七项及验证方式">
+  <colgroup><col style="width:24%"><col style="width:76%"></colgroup>
+  <thead><tr><th>项目</th><th>验证方式</th></tr></thead>
+  <tbody>
+    <tr><td>线上环境可用</td><td>2026-12-06 检查线上地址：页面连接的是线上后端，演示账号可登录，智能顾问可回答</td></tr>
+    <tr><td>后端与规则引擎</td><td>后端 40 项自检全部通过，规则引擎 9 项自检通过</td></tr>
+    <tr><td>端侧 AI 的“顾问的判断”</td><td>用 11 份测试档案（中文、英文、西班牙文）运行，结果中没有冒充卖家、编造价格的句子；照抄示例价格的一句被数字校验删除</td></tr>
+    <tr><td>界面</td><td>5 个页面在三种语言下检查；首页在 4 种桌面宽度、矮屏和手机宽度下检查</td></tr>
+    <tr><td>同路人案例</td><td>374 条事实由独立核对者重开来源检查，删除 13 条，改正 43 条</td></tr>
+    <tr><td>大湾区数据</td><td>49 条事实独立核对，14 条被改正或删除；企业总部所在城市按交易所披露的公司资料核对</td></tr>
+    <tr><td>知乎离线精选</td><td>22 条的标题和链接在知乎搜索中确认</td></tr>
+  </tbody>
+</table>
+
+<h2 id="app-2"><span class="n">B</span>还没有验证的</h2>
+
+<div class="callout warm"><span class="lab">尚未验证</span>
+<ul>
+  <li>没有真实用户，没有收入。第 5、6、8 节的转化率、客单价和收入都是假设。</li>
+  <li>还没有做卖家访谈。第一批 5 位安排在决赛前，20 位在 2027 年一季度完成。</li>
+  <li>知乎搜索和知乎直答按官方文档实现，并用模拟服务器端到端测通，还没有用真实 Token 联调。</li>
+  <li>自带 API Key 的 7 家模型按各家公开协议实现，没有逐一用真实密钥测试。</li>
+  <li>Windows 安装包还没有在真实 Windows 电脑上完整验证。</li>
+  <li>马来西亚的资料深度不如越南；联系线索目前只有越南消费电子一个品类。</li>
+  <li>知乎离线精选的摘要依据公开摘录撰写，没有读到全文。</li>
+</ul>
+</div>
+
+<h2 id="app-3"><span class="n">C</span>主要数据来源</h2>
+
+<p>正文中的每个外部数字都在出现处给出了链接。三类最常用的来源如下。</p>
+
+<ul class="labeled">
+  <li><strong>外贸数据</strong><span>海关总署与国新办发布会、外交部国家概况页面、广东省与深圳市的官方通报。</span></li>
+  <li><strong>知乎与赛事</strong><span><a href="https://hackathon-s3.event.zhihu.com/">知乎黑客松 S3 官网</a>、<a href="https://developer.zhihu.com">知乎数据开放平台</a>、知乎话题页。</span></li>
+  <li><strong>产品内数据</strong><span>同路人、大湾区航线与服务、地区概况的每一条都在产品页面上链接到原始来源。</span></li>
+</ul>
+
+</section>

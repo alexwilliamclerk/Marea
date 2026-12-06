@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 296" width="658" height="296">
+<rect x="0" y="0" width="658" height="92" fill="#0e2a44" rx="12"/>
+<path d="M40 24 l3.4 10.6 l10.6 3.4 l-10.6 3.4 l-3.4 10.6 l-3.4 -10.6 l-10.6 -3.4 l10.6 -3.4 Z" fill="#e2b77f"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="72" y="28" font-size="11" fill="#e2b77f" font-weight="600" letter-spacing="1">北极星指标</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="72" y="54" font-size="20" fill="#ffffff" font-weight="600">每月「被用起来的计划」数量</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="72" y="75" font-size="12" fill="#b9d2e4">提交档案后 7 天内完成至少三项任务的计划</text>
+<line x1="436" y1="22" x2="436" y2="70" stroke="#ffffff" stroke-width="1" opacity="0.18"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="454" y="42" font-size="12" fill="#d3e2ee">衡量卖家有没有真的开始行动，</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="454" y="61" font-size="12" fill="#d3e2ee">而不是来看了一眼</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="0" y="122" font-size="12.5" fill="#14233a" font-weight="600">过关标准</text>
+<line x1="62" y1="118" x2="658" y2="118" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="0.5" y="136.5" width="121" height="157" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="12" y="162" font-size="12.5" fill="#14233a" font-weight="600">档案完成率</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="11" y="212" fill="#1d5b86"><tspan font-family="Georgia, serif" font-size="40">60</tspan><tspan dx="2" font-family="Georgia, serif" font-size="19">%</tspan></text>
+<line x1="12" y1="228" x2="110" y2="228" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="12" y="248" font-size="10.5" fill="#6a798f">开始填写的人里</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="12" y="264" font-size="10.5" fill="#6a798f">提交档案的比例</text>
+<rect x="134.5" y="136.5" width="121" height="157" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="146" y="162" font-size="12.5" fill="#14233a" font-weight="600">计划激活率</text>
+<rect x="186.5" y="126.5" width="58" height="19" fill="#fbf3e8" rx="9.5" stroke="#ecd3b0" stroke-width="1"/>
+<path d="M197 132.5 L200.5 136 L197 139.5 L193.5 136Z" fill="#c8873a" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="235" y="139.8" font-size="10.5" fill="#c8873a" font-weight="600" text-anchor="end">关口 2</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="145" y="212" fill="#1d5b86"><tspan font-family="Georgia, serif" font-size="40">30</tspan><tspan dx="2" font-family="Georgia, serif" font-size="19">%</tspan></text>
+<line x1="146" y1="228" x2="244" y2="228" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="146" y="248" font-size="10.5" fill="#6a798f">提交档案后 7 天内</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="146" y="264" font-size="10.5" fill="#6a798f">完成至少三项任务</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="146" y="280" font-size="10.5" fill="#6a798f">的比例</text>
+<rect x="268.5" y="136.5" width="121" height="157" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="280" y="162" font-size="12.5" fill="#14233a" font-weight="600">知乎原文点击率</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="279" y="212" fill="#1d5b86"><tspan font-family="Georgia, serif" font-size="40">25</tspan><tspan dx="2" font-family="Georgia, serif" font-size="19">%</tspan></text>
+<line x1="280" y1="228" x2="378" y2="228" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="280" y="248" font-size="10.5" fill="#6a798f">打开计划页的用户里</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="280" y="264" font-size="10.5" fill="#6a798f">点开至少一条</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="280" y="280" font-size="10.5" fill="#6a798f">知乎原文的比例</text>
+<rect x="402.5" y="136.5" width="121" height="157" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="162" font-size="12.5" fill="#14233a" font-weight="600">服务意向率</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="413" y="212" fill="#1d5b86"><tspan font-family="Georgia, serif" font-size="40">8</tspan><tspan dx="6" font-size="10.5" fill="#6a798f">/ 100 份档案</tspan></text>
+<line x1="414" y1="228" x2="512" y2="228" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="248" font-size="10.5" fill="#6a798f">每 100 份档案中</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="264" font-size="10.5" fill="#6a798f">主动联系服务商</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="414" y="280" font-size="10.5" fill="#6a798f">的数量</text>
+<rect x="536.5" y="136.5" width="121" height="157" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="548" y="162" font-size="12.5" fill="#14233a" font-weight="600">付费验证</text>
+<rect x="588.5" y="126.5" width="58" height="19" fill="#fbf3e8" rx="9.5" stroke="#ecd3b0" stroke-width="1"/>
+<path d="M599 132.5 L602.5 136 L599 139.5 L595.5 136Z" fill="#c8873a" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="637" y="139.8" font-size="10.5" fill="#c8873a" font-weight="600" text-anchor="end">关口 3</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="547" y="212" fill="#1d5b86"><tspan font-family="Georgia, serif" font-size="40">2</tspan><tspan dx="6" font-size="10.5" fill="#6a798f">/ 3 项</tspan></text>
+<line x1="548" y1="228" x2="646" y2="228" stroke="#dfe5ec" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="548" y="248" font-size="10.5" fill="#6a798f">机构版、服务撮合、</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="548" y="264" font-size="10.5" fill="#6a798f">专业版三项中</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="548" y="280" font-size="10.5" fill="#6a798f">产生真实收款的项数</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 104" width="658" height="104">
+<text x="0" y="34" font-family="&quot;PingFang SC&quot;, sans-serif" fill="#14233a"><tspan font-family="Georgia, serif" font-size="34">18</tspan><tspan dx="4" font-size="12" fill="#6a798f">家</tspan></text>
+<text x="0" y="55" font-family="&quot;PingFang SC&quot;, sans-serif" font-size="12" fill="#3b4b62" font-weight="500">仍在扩张</text>
+<rect x="0" y="68" width="234.72" height="22" fill="#1d5b86"/>
+<text x="236.72" y="34" font-family="&quot;PingFang SC&quot;, sans-serif" fill="#14233a"><tspan font-family="Georgia, serif" font-size="34">21</tspan><tspan dx="4" font-size="12" fill="#6a798f">家</tspan></text>
+<text x="236.71999999999997" y="55" font-family="&quot;PingFang SC&quot;, sans-serif" font-size="12" fill="#3b4b62" font-weight="500">平稳</text>
+<rect x="236.72" y="68" width="273.84" height="22" fill="#8fb6d2"/>
+<text x="512.56" y="34" font-family="&quot;PingFang SC&quot;, sans-serif" fill="#14233a"><tspan font-family="Georgia, serif" font-size="34">8</tspan><tspan dx="4" font-size="12" fill="#6a798f">家</tspan></text>
+<text x="512.56" y="55" font-family="&quot;PingFang SC&quot;, sans-serif" font-size="12" fill="#3b4b62" font-weight="500">有过收缩</text>
+<rect x="512.56" y="68" width="104.32" height="22" fill="#c8873a"/>
+<text x="658" y="34" font-family="&quot;PingFang SC&quot;, sans-serif" fill="#14233a" text-anchor="end"><tspan font-family="Georgia, serif" font-size="34">3</tspan><tspan dx="4" font-size="12" fill="#6a798f">家</tspan></text>
+<text x="658" y="55" font-family="&quot;PingFang SC&quot;, sans-serif" font-size="12" fill="#3b4b62" font-weight="500" text-anchor="end">已经退出</text>
+<rect x="618.88" y="68" width="39.12" height="22" fill="#14233a"/>
+<line x1="0" y1="97.500" x2="658" y2="97.500" stroke="#dfe5ec" stroke-width="1"/>
+</svg>

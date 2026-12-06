@@ -1,0 +1,22 @@
+Marea · 快速开始
+==================
+
+完整说明见项目根目录的 README.md。最短路径：
+
+  Windows：双击根目录的 start-all.bat
+  macOS：在 Finder 里双击根目录的 start-all.command（.bat 在 Mac 上只会被编辑器打开）
+  Linux：在根目录运行 ./start-all.sh
+
+它会一次启动三样东西，并打开网页 http://localhost:5173
+  · skill 服务（8100）：需要 Node.js 18+，电脑上没有就自动下载到 .tools\node
+  · 后端（8000）：需要 Python 3.9+（Windows 上没有就自动下载到 .tools\python），第一次启动自动装依赖
+  · 前端（5173）：后端开着时自动连上，不用改配置
+
+第一次启动要联网（约 50–100 MB），不需要管理员权限，所有东西都装在项目文件夹里。
+
+设置都在根目录的 config.env（端口、令牌、数据库）。默认用 SQLite，零配置；切 MySQL 见 database/README.md。
+
+演示账号：demo@example.com / demo1234（不收费，没有充值和余额）
+
+端侧模型：第一次使用要在演示电脑上提前下载（网页右上「模型」窗口里点"现在下载模型"，约 870MB，
+需要支持 WebGPU 的 Chrome 或 Edge）。它会在浏览器里检索团队知识库和本站资料来回答，不依赖后端。

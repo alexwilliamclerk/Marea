@@ -1,0 +1,39 @@
+{
+  "name": "marea-trade-skill",
+  "version": "2.0.0",
+  "quarter": "2026Q4",
+  "description": "出海落地决策 skill 服务：越南（经济/土地/政策/合规失败案例）+ 马来西亚（出海案例），供 FastAPI 后端（Agent 契约）、海外平台（REST/OpenAPI）与本地 Agent（MCP）调用",
+  "dataCutoff": { "vn_sheets": "2026-11-27", "vn_policy_compliance": "2026-11-30", "my_cases": "2026-11" },
+  "fxVndPerUsd": 25687,
+  "entrypoints": {
+    "agent": "POST /agent —— FastAPI 后端契约（README 方式 A）：type=chat 聊天 + 分析任务，需 X-Internal-Token",
+    "rest": "node server.js → http://localhost:8100（OpenAPI: /openapi.json，文档页: /）",
+    "mcp": "node mcp-stdio.js",
+    "frontend_demo": "marea 前端直连：js/config.js 改 mock:false + apiBase 指向本服务"
+  },
+  "backendIntegration": {
+    "step": "后端 run.bat 前设置环境变量",
+    "env": { "AGENT_MODE": "http", "AGENT_URL": "http://127.0.0.1:8100/agent", "INTERNAL_TOKEN": "与 SKILL_INTERNAL_TOKEN 相同" },
+    "chatContract": "{type:'chat', region:{code}, mode, seller_country, language, message, history} → {answer, sources, disclaimer}",
+    "taskContract": "{task_id, task_type, region:{code}, input:{...}, callback_url} → {status:'succeeded', result:{summary, sections, sources, disclaimer}}"
+  },
+  "skills": [
+    { "task_type": "market_entry", "name": "落地决策四问分析", "markets": ["vn"], "input": "product/text" },
+    { "task_type": "site_selection", "name": "选址与用地建议", "markets": ["vn"], "input": "product/industry, province 可选" },
+    { "task_type": "compliance_check", "name": "合规体检（五阶段清单+九条红线）", "markets": ["vn"], "input": "product/industry, stage 可选" },
+    { "task_type": "failure_cases", "name": "失败案例警示（七类真实败局）", "markets": ["vn"], "input": "product/industry, category 可选" },
+    { "task_type": "case_benchmark", "name": "同行案例对标（马来西亚 12 案）", "markets": ["my"], "input": "product/industry" },
+    { "task_type": "market_snapshot", "name": "市场速览", "markets": ["vn", "my"], "input": "无必填" }
+  ],
+  "auth": {
+    "agent": "X-Internal-Token（默认 dev-internal-token，生产两端同换长随机串）",
+    "rest": "SKILL_API_KEYS 设置后 /api/v1/* 需 x-api-key 或 Bearer；未设置免鉴权（演示）"
+  },
+  "ironRules": [
+    "所有数字必须带口径与年份；同一指标可能有两个口径",
+    "FDI 注册额（意向）≠ 到位额（真金白银）",
+    "工业地租为 50 年租期一次性总价，不是年租"
+  ],
+  "disclaimer": "用地紧张度 1–5 为产品化主观评分，不作为投资建议",
+  "quarterlyUpdate": "zcode-python tools/build_data.py <新底表.xlsx> --out data/sheets.json 后重启；政策/合规/案例包按新报告手工同步 data/*.json"
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Marea — Peer stories</title>
+  <meta name="description" content="Real companies from the US, Europe and China that already went into Vietnam and Malaysia: their route, timeline and sources.">
+  <meta name="theme-color" content="#f1f7fb">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sea.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/dock.css">
+  <link rel="stylesheet" href="css/chat.css">
+  <link rel="stylesheet" href="css/overlays.css">
+  <link rel="stylesheet" href="css/plan.css">
+  <link rel="stylesheet" href="css/peers.css">
+  <script>
+    // Opened straight from the folder (file://, e.g. a double-click in Explorer): the browser will not
+    // run the page's modules there, so the page would stay empty. Say how to start Marea instead.
+    if (location.protocol === 'file:') document.addEventListener('DOMContentLoaded', function () {
+      document.documentElement.className = '';
+      var link = '<a href="http://localhost:5173">http://localhost:5173</a>';
+      document.body.innerHTML = '<div style="max-width:680px;padding:40px;font:16px/1.7 sans-serif">'
+        + '<p lang="zh-CN">直接双击 HTML 文件无法运行 Marea。请双击桌面上的 Marea 图标（或 Marea 文件夹里的 start-all.bat，macOS 上是 start-all.command）启动，浏览器会自动打开；如果没有打开，请在浏览器里访问 ' + link + '。</p>'
+        + '<p lang="en">Marea does not run from an HTML file opened directly. Start it with the Marea icon on the desktop, or start-all.bat in the Marea folder (start-all.command on macOS); the browser then opens it. If it does not, go to ' + link + '.</p>'
+        + '</div>';
+    });
+    document.documentElement.classList.add('js');
+    // A refresh starts at the top of the page: the browser would otherwise put you back where you
+    // were, or at the #section in the address. Links from other pages (index.html#advisor-app,
+    // profile.html#group-compete) still land on their section.
+    (function () {
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      if (!nav) return;
+      if (nav.type !== 'reload') {
+        // Arriving with a #section: land on it once fonts and images have settled the layout.
+        if (location.hash) window.addEventListener('load', function () {
+          var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (el) el.scrollIntoView({ block: 'start', behavior: 'instant' });
+        });
+        return;
+      }
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      var top = function () { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); };
+      top();
+      document.addEventListener('DOMContentLoaded', top);
+      window.addEventListener('load', top);
+    })();
+  </script>
+</head>
+<body class="page-plan">
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Same pale water as the top of the home page, without the photo -->
+  <div class="sea" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="brand" href="index.html" aria-label="Marea">
+        <svg class="brand__mark" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14.4 3c3.9 4.8 6.3 9.9 6.8 15.6h-6.8V3Z" fill="currentColor"/>
+          <path d="M12.3 7c-1.2 4.3-3.2 8.2-5.9 11.6h5.9V7Z" fill="currentColor" opacity=".42"/>
+          <path d="M4 22.6c2.2 1.5 4.4 1.5 6.6 0 2.2 1.5 4.5 1.5 6.8 0 2.2 1.5 4.4 1.5 6.6 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">Marea</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="profile.html" data-i18n="nav.profile">Product profile</a>
+        <a href="plan.html" data-i18n="nav.plan">My plan</a>
+        <a href="peers.html" aria-current="page" data-i18n="nav.peers">Peer stories</a>
+        <a href="regions.html" data-i18n="nav.regions">Regions</a>
+        <a href="index.html#advisor" data-i18n="nav.advisor">Advisor</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" id="lang" role="group" data-i18n-attr="aria-label:a11y.language">
+          <button type="button" data-lang="en" lang="en">EN</button>
+          <button type="button" data-lang="zh" lang="zh">中文</button>
+          <button type="button" data-lang="es" lang="es">ES</button>
+        </div>
+        <div class="account" id="account"></div>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:a11y.menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="plan-page peers-page">
+    <div class="container">
+      <header class="plan-head">
+        <p class="eyebrow" data-i18n="peers.eyebrow"></p>
+        <h1 data-i18n-html="peers.title"></h1>
+        <p class="section__sub" id="peers-sub"></p>
+      </header>
+      <!-- The three closest to your product profile, if you have one (js/peerspage.js) -->
+      <div id="peers-top"></div>
+      <section id="peers-all" data-toc="peers.tocAll">
+        <div class="peers-filters panel" id="peers-filters"></div>
+        <div class="peers-grid" id="peers-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Marea</span>
+        <span data-i18n="footer.tagline"></span>
+      </div>
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="index.html#markets" data-i18n="nav.markets"></a>
+        <a href="index.html#playbook" data-i18n="nav.playbook"></a>
+        <a href="index.html#advisor" data-i18n="nav.advisor"></a>
+        <a href="regions.html" data-i18n="nav.regions"></a>
+        <a href="peers.html" data-i18n="nav.peers"></a>
+        <a href="profile.html" data-i18n="nav.profile"></a>
+        <a href="plan.html" data-i18n="nav.plan"></a>
+      </nav>
+      <div class="footer__meta">
+        <span data-i18n="footer.rights"></span>
+        <a href="https://www.pexels.com/photo/city-harbor-on-foggy-day-10726228/" target="_blank" rel="noopener noreferrer">Photo: SimplyArt4794 / Pexels</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="support-root"></div>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/peerspage.js"></script>
+</body>
+</html>

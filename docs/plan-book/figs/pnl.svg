@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 490" width="658" height="490" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" role="img">
+<rect x="0" y="57" width="10" height="10" fill="#1d5b86" rx="2"/>
+<text x="18" y="66" font-size="11.5" fill="#3b4b62">收入</text>
+<rect x="0" y="79" width="10" height="2.5" fill="#a7b3c2"/>
+<rect x="0" y="81.75" width="10" height="2.5" fill="#7f8ea2"/>
+<rect x="0" y="84.5" width="10" height="2.5" fill="#56667c"/>
+<rect x="0" y="87.25" width="10" height="2.5" fill="#2f3f56"/>
+<text x="18" y="88" font-size="11.5" fill="#3b4b62">成本（四项）</text>
+<rect x="0.5" y="101.5" width="9" height="9" fill="#eaf3f9" rx="2" stroke="#2a76ad" stroke-width="1"/>
+<text x="18" y="110" font-size="11.5" fill="#3b4b62">结余</text>
+<line x1="0" y1="206.5" x2="658" y2="206.5" stroke="#c3ccd7" stroke-width="1"/>
+<path d="M165,206 V201.111 Q165,197.111 169,197.111 H213 Q217,197.111 217,201.111 V206 Z" fill="#1d5b86"/>
+<rect x="229" y="203.778" width="52" height="2.22222" fill="#2f3f56"/>
+<rect x="229" y="201.926" width="52" height="1.85185" fill="#56667c"/>
+<rect x="229" y="201.185" width="52" height="0.740741" fill="#7f8ea2"/>
+<rect x="229" y="199.333" width="52" height="1.85185" fill="#a7b3c2"/>
+<path d="M229.5,198.833 V198.833 Q229.5,197.611 231.222,197.611 H278.778 Q280.5,197.611 280.5,198.833 V198.833 Z" fill="#eaf3f9" stroke="#2a76ad" stroke-width="1"/>
+<text x="191" y="168.111" font-size="10.5" fill="#6a798f" text-anchor="middle">收入</text>
+<text x="191" y="189.111" font-size="19" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">24.0</text>
+<text x="255" y="172.111" font-size="10.5" fill="#56667c" text-anchor="middle">成本 18</text>
+<text x="255" y="188.111" font-size="11" fill="#1d5b86" font-weight="600" text-anchor="middle">结余 6.0</text>
+<text x="223" y="229" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">2027 年</text>
+<path d="M339,206 V163.556 Q339,159.556 343,159.556 H387 Q391,159.556 391,163.556 V206 Z" fill="#1d5b86"/>
+<rect x="403" y="186" width="52" height="20" fill="#2f3f56"/>
+<rect x="403" y="180.444" width="52" height="5.55556" fill="#56667c"/>
+<rect x="403" y="178.222" width="52" height="2.22222" fill="#7f8ea2"/>
+<rect x="403" y="170.815" width="52" height="7.40741" fill="#a7b3c2"/>
+<rect x="403" y="185.5" width="52" height="1" fill="#ffffff"/>
+<path d="M403.5,170.315 V163.556 Q403.5,160.056 407.5,160.056 H450.5 Q454.5,160.056 454.5,163.556 V170.315 Z" fill="#eaf3f9" stroke="#2a76ad" stroke-width="1"/>
+<text x="365" y="130.556" font-size="10.5" fill="#6a798f" text-anchor="middle">收入</text>
+<text x="365" y="151.556" font-size="19" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">125.4</text>
+<text x="429" y="134.556" font-size="10.5" fill="#56667c" text-anchor="middle">成本 95</text>
+<text x="429" y="150.556" font-size="11" fill="#1d5b86" font-weight="600" text-anchor="middle">结余 30.4</text>
+<text x="397" y="229" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">2028 年</text>
+<path d="M513,206 V60 Q513,56 517,56 H561 Q565,56 565,60 V206 Z" fill="#1d5b86"/>
+<rect x="577" y="140.815" width="52" height="65.1852" fill="#2f3f56"/>
+<rect x="577" y="126" width="52" height="14.8148" fill="#56667c"/>
+<rect x="577" y="120.815" width="52" height="5.18519" fill="#7f8ea2"/>
+<rect x="577" y="98.5926" width="52" height="22.2222" fill="#a7b3c2"/>
+<rect x="577" y="140.315" width="52" height="1" fill="#ffffff"/>
+<rect x="577" y="125.5" width="52" height="1" fill="#ffffff"/>
+<rect x="577" y="120.315" width="52" height="1" fill="#ffffff"/>
+<path d="M577.5,98.0926 V60 Q577.5,56.5 581.5,56.5 H624.5 Q628.5,56.5 628.5,60 V98.0926 Z" fill="#eaf3f9" stroke="#2a76ad" stroke-width="1"/>
+<text x="539" y="27" font-size="10.5" fill="#6a798f" text-anchor="middle">收入</text>
+<text x="539" y="48" font-size="19" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">405.0</text>
+<text x="603" y="31" font-size="10.5" fill="#56667c" text-anchor="middle">成本 290</text>
+<text x="603" y="47" font-size="11" fill="#1d5b86" font-weight="600" text-anchor="middle">结余 115.0</text>
+<text x="571" y="229" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">2029 年</text>
+<line x1="0" y1="246.5" x2="658" y2="246.5" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="0" y="254" width="10" height="10" fill="#1d5b86" rx="2"/>
+<text x="18" y="263.2" font-size="11.5" fill="#3b4b62">收入</text>
+<text x="223" y="263.4" font-size="12.5" fill="#14233a" text-anchor="middle">24.0</text>
+<text x="397" y="263.4" font-size="12.5" fill="#14233a" text-anchor="middle">125.4</text>
+<text x="571" y="263.4" font-size="12.5" fill="#14233a" text-anchor="middle">405.0</text>
+<line x1="0" y1="272.5" x2="658" y2="272.5" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="0" y="280" width="10" height="10" fill="#2f3f56" rx="2"/>
+<text x="18" y="289.2" font-size="11.5" fill="#3b4b62">团队</text>
+<text x="223" y="289.4" font-size="12.5" fill="#14233a" text-anchor="middle">6</text>
+<text x="223" y="304" font-size="10.5" fill="#6a798f" text-anchor="middle">兼职与实习，创始成员不领薪</text>
+<text x="397" y="289.4" font-size="12.5" fill="#14233a" text-anchor="middle">54</text>
+<text x="397" y="304" font-size="10.5" fill="#6a798f" text-anchor="middle">3 名全职</text>
+<text x="571" y="289.4" font-size="12.5" fill="#14233a" text-anchor="middle">176</text>
+<text x="571" y="304" font-size="10.5" fill="#6a798f" text-anchor="middle">8 名全职</text>
+<rect x="0" y="320" width="10" height="10" fill="#56667c" rx="2"/>
+<text x="18" y="329.2" font-size="11.5" fill="#3b4b62">内容核对与专业审校</text>
+<text x="223" y="329.4" font-size="12.5" fill="#14233a" text-anchor="middle">5</text>
+<text x="397" y="329.4" font-size="12.5" fill="#14233a" text-anchor="middle">15</text>
+<text x="571" y="329.4" font-size="12.5" fill="#14233a" text-anchor="middle">40</text>
+<rect x="0" y="346" width="10" height="10" fill="#7f8ea2" rx="2"/>
+<text x="18" y="355.2" font-size="11.5" fill="#3b4b62">云服务与接口</text>
+<text x="223" y="355.4" font-size="12.5" fill="#14233a" text-anchor="middle">2</text>
+<text x="397" y="355.4" font-size="12.5" fill="#14233a" text-anchor="middle">6</text>
+<text x="571" y="355.4" font-size="12.5" fill="#14233a" text-anchor="middle">14</text>
+<rect x="0" y="372" width="10" height="10" fill="#a7b3c2" rx="2"/>
+<text x="18" y="381.2" font-size="11.5" fill="#3b4b62">市场与差旅</text>
+<text x="223" y="381.4" font-size="12.5" fill="#14233a" text-anchor="middle">5</text>
+<text x="397" y="381.4" font-size="12.5" fill="#14233a" text-anchor="middle">20</text>
+<text x="571" y="381.4" font-size="12.5" fill="#14233a" text-anchor="middle">60</text>
+<line x1="0" y1="390.5" x2="658" y2="390.5" stroke="#c3ccd7" stroke-width="1"/>
+<rect x="0" y="399" width="10" height="2.5" fill="#a7b3c2"/>
+<rect x="0" y="401.75" width="10" height="2.5" fill="#7f8ea2"/>
+<rect x="0" y="404.5" width="10" height="2.5" fill="#56667c"/>
+<rect x="0" y="407.25" width="10" height="1.75" fill="#2f3f56"/>
+<text x="18" y="408.2" font-size="11.5" fill="#14233a" font-weight="600">成本合计</text>
+<text x="223" y="408.4" font-size="12.5" fill="#14233a" font-weight="600" text-anchor="middle">18</text>
+<text x="397" y="408.4" font-size="12.5" fill="#14233a" font-weight="600" text-anchor="middle">95</text>
+<text x="571" y="408.4" font-size="12.5" fill="#14233a" font-weight="600" text-anchor="middle">290</text>
+<rect x="0" y="422" width="658" height="36" fill="#eaf3f9" rx="8"/>
+<rect x="8.5" y="435.5" width="9" height="9" fill="#ffffff" rx="2" stroke="#2a76ad" stroke-width="1"/>
+<text x="26" y="444.4" font-size="12" fill="#14233a" font-weight="600">结余</text>
+<text x="223" y="446.5" font-size="19" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">6.0</text>
+<text x="397" y="446.5" font-size="19" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">30.4</text>
+<text x="571" y="446.5" font-size="19" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">115.0</text>
+<rect x="0" y="471" width="34" height="18" fill="#fbf3e8" rx="9" stroke="#c8873a" stroke-width="1"/>
+<text x="17" y="484" font-size="10.5" fill="#a9691c" font-weight="600" text-anchor="middle">假设</text>
+<text x="42" y="484" font-size="11" fill="#3b4b62">团队测算 · 基准情景 · 均为假设，尚未经真实收款验证</text>
+<text x="658" y="484" font-size="11" fill="#6a798f" text-anchor="end">单位：万元</text>
+</svg>

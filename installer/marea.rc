@@ -1,0 +1,33 @@
+#pragma code_page(65001)
+#include <windows.h>
+
+// Icon shown in Explorer, on the taskbar and on the shortcuts.
+1 ICON "marea.ico"
+// Runs as the normal user (no UAC prompt even though the installer is called "Setup").
+1 RT_MANIFEST "app.manifest"
+// The install script the installer hands to PowerShell (marea.c: INSTALL_SCRIPT).
+2 RCDATA "install.ps1"
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404b0"
+    BEGIN
+      VALUE "CompanyName", "Marea"
+      VALUE "FileDescription", "Marea 智能出海销售顾问"
+      VALUE "ProductName", "Marea"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "ProductVersion", "1.0.0"
+      VALUE "LegalCopyright", "© 2026 Marea"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0804, 1200
+  END
+END

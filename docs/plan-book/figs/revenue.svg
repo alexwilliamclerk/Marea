@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 658 402" width="658" height="402" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" role="img">
+<line x1="0" y1="352.5" x2="658" y2="352.5" stroke="#c3ccd7" stroke-width="1"/>
+<rect x="16" y="344" width="96" height="8" fill="#0e2a44"/>
+<rect x="16" y="339.2" width="96" height="4.8" fill="#2a76ad"/>
+<path d="M16,339.2 V338.8 Q16,336 18.8,336 H109.2 Q112,336 112,338.8 V339.2 Z" fill="#86b7da"/>
+<rect x="16" y="343.25" width="96" height="1.5" fill="#ffffff"/>
+<rect x="16" y="338.45" width="96" height="1.5" fill="#ffffff"/>
+<text x="64" y="326" font-size="27" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">24.0</text>
+<text x="64" y="375" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">2027 年</text>
+<text x="64" y="394" font-size="11" fill="#6a798f" text-anchor="middle">新增档案 3,000 份</text>
+<rect x="124" y="300.5" width="9" height="9" fill="#86b7da" rx="2"/>
+<text x="139" y="309" font-size="11" fill="#3b4b62">专业版订阅</text>
+<text x="220" y="309" font-size="11.5" fill="#14233a" font-weight="600" text-anchor="end">4.8</text>
+<rect x="124" y="318.5" width="9" height="9" fill="#2a76ad" rx="2"/>
+<text x="139" y="327" font-size="11" fill="#3b4b62">服务撮合</text>
+<text x="220" y="327" font-size="11.5" fill="#14233a" font-weight="600" text-anchor="end">7.2</text>
+<rect x="124" y="336.5" width="9" height="9" fill="#0e2a44" rx="2"/>
+<text x="139" y="345" font-size="11" fill="#3b4b62">机构版</text>
+<text x="220" y="345" font-size="11.5" fill="#14233a" font-weight="600" text-anchor="end">12</text>
+<rect x="236" y="320" width="96" height="32" fill="#0e2a44"/>
+<rect x="236" y="290" width="96" height="30" fill="#2a76ad"/>
+<path d="M236,290 V272.4 Q236,268.4 240,268.4 H328 Q332,268.4 332,272.4 V290 Z" fill="#86b7da"/>
+<rect x="236" y="319.25" width="96" height="1.5" fill="#ffffff"/>
+<rect x="236" y="289.25" width="96" height="1.5" fill="#ffffff"/>
+<text x="284" y="340.6" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">48</text>
+<text x="284" y="309.6" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">45</text>
+<text x="284" y="283.8" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">32.4</text>
+<text x="284" y="258.4" font-size="27" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">125.4</text>
+<text x="284" y="375" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">2028 年</text>
+<text x="284" y="394" font-size="11" fill="#6a798f" text-anchor="middle">新增档案 12,000 份</text>
+<rect x="456" y="252" width="96" height="100" fill="#0e2a44"/>
+<rect x="456" y="162" width="96" height="90" fill="#2a76ad"/>
+<path d="M456,162 V86 Q456,82 460,82 H548 Q552,82 552,86 V162 Z" fill="#86b7da"/>
+<rect x="456" y="251.25" width="96" height="1.5" fill="#ffffff"/>
+<rect x="456" y="161.25" width="96" height="1.5" fill="#ffffff"/>
+<text x="504" y="306.6" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">150</text>
+<text x="504" y="211.6" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">135</text>
+<text x="504" y="126.6" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">120</text>
+<text x="504" y="72" font-size="27" fill="#14233a" text-anchor="middle" font-family="Baskerville, Baskervville, Georgia, serif">405.0</text>
+<text x="504" y="375" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">2029 年</text>
+<text x="504" y="394" font-size="11" fill="#6a798f" text-anchor="middle">新增档案 30,000 份</text>
+<line x1="557" y1="302" x2="565" y2="302" stroke="#98a4b5" stroke-width="1"/>
+<rect x="571" y="297.5" width="9" height="9" fill="#0e2a44" rx="2"/>
+<text x="586" y="306.2" font-size="11.5" fill="#14233a">机构版</text>
+<line x1="557" y1="207" x2="565" y2="207" stroke="#98a4b5" stroke-width="1"/>
+<rect x="571" y="202.5" width="9" height="9" fill="#2a76ad" rx="2"/>
+<text x="586" y="211.2" font-size="11.5" fill="#14233a">服务撮合</text>
+<line x1="557" y1="122" x2="565" y2="122" stroke="#98a4b5" stroke-width="1"/>
+<rect x="571" y="117.5" width="9" height="9" fill="#86b7da" rx="2"/>
+<text x="586" y="126.2" font-size="11.5" fill="#14233a">专业版订阅</text>
+<rect x="0" y="413" width="34" height="18" fill="#fbf3e8" rx="9" stroke="#c8873a" stroke-width="1"/>
+<text x="17" y="426" font-size="10.5" fill="#a9691c" font-weight="600" text-anchor="middle">假设</text>
+<text x="42" y="426" font-size="11" fill="#3b4b62">团队测算 · 基准情景 · 均为假设，尚未经真实收款验证</text>
+<text x="658" y="426" font-size="11" fill="#6a798f" text-anchor="end">单位：万元</text>
+</svg>

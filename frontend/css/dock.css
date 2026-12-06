@@ -1,0 +1,55 @@
+/* ───────── On-page dock (js/dock.js) ─────────
+   A capsule floating at the right edge of wide screens: one button per section of the page, an
+   icon over a short name, the section being read filled in. Below 1100 px it is not shown. */
+.dock { display: none; }
+
+@media (min-width: 1100px) {
+  .dock:not([hidden]) {
+    position: fixed; right: 16px; top: 50%; z-index: 45; transform: translateY(-50%);
+    display: grid; gap: 4px; padding: 8px;
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.82);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3); backdrop-filter: blur(18px) saturate(1.3);
+    box-shadow: 0 0 0 1px rgba(20, 35, 58, 0.06), 0 22px 48px -26px rgba(18, 50, 90, 0.5);
+    animation: dock-in 0.5s var(--ease) both;
+  }
+  /* Room for it: on screens too narrow to fit it beside the page, the page moves left a little. */
+  html.has-dock body { padding-right: clamp(0px, calc(104px - (100vw - 1240px) / 2), 88px); }
+}
+@keyframes dock-in { from { opacity: 0; transform: translate(12px, -50%); } }
+
+.dock__item {
+  display: grid; justify-items: center; align-content: center; gap: 4px;
+  width: 64px; min-height: 60px; padding: 8px 4px; border-radius: 18px;
+  color: var(--ink-2); text-align: center;
+  transition: background 0.2s, color 0.2s, box-shadow 0.25s;
+}
+.dock__item:hover { background: rgba(20, 35, 58, 0.06); color: var(--ink); }
+.dock__icon { display: grid; color: var(--ink-3); transition: color 0.2s; }
+.dock__icon svg { width: 22px; height: 22px; }
+.dock__item:hover .dock__icon { color: var(--ink-2); }
+.dock__text { max-width: 100%; font-size: 11.5px; font-weight: 500; line-height: 1.25; overflow-wrap: anywhere; }
+:lang(zh) .dock__text { font-size: 12px; letter-spacing: 0.02em; }
+
+.dock__item.is-active {
+  background: linear-gradient(160deg, #2a76ad, var(--accent) 70%);
+  color: #fff;
+  box-shadow: 0 12px 24px -12px rgba(29, 91, 134, 0.75);
+}
+.dock__item.is-active .dock__icon { color: #fff; }
+.dock__item:focus-visible { outline-offset: 2px; }
+
+/* Short screens (Windows laptops at 125–150% scaling): tighter buttons; very short: icons only. */
+@media (min-width: 1100px) and (max-height: 700px) {
+  .dock__item { min-height: 50px; padding-block: 6px; gap: 3px; }
+  .dock__icon svg { width: 20px; height: 20px; }
+  .dock__text, :lang(zh) .dock__text { font-size: 11px; }
+}
+@media (min-width: 1100px) and (max-height: 540px) {
+  .dock__item { width: 48px; min-height: 42px; }
+  .dock__text { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dock:not([hidden]) { animation: none; }
+}

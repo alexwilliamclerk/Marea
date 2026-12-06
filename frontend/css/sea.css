@@ -1,0 +1,36 @@
+/* Fixed photographic sea. The stage (photo + ships) and the mist are separate
+   compositor layers: scrolling only changes their transform / opacity. */
+.sea {
+  position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none;
+  background: linear-gradient(180deg, #f1f7fb 0%, #fbfcfd 46%, #f4f9fc 100%);
+  contain: strict;
+  /* The photo layer is larger than the screen and moves on its own GPU layer. While the browser
+     bounces the page (pull to refresh, rubber-band scrolling) such layers can slip out from under
+     the haze; clip-path keeps them cut to this box, so a pull shows only the pale page colour. */
+  clip-path: inset(0);
+}
+.sea__stage { position: absolute; left: 0; top: 0; opacity: 0; will-change: transform; transition: opacity 1.4s ease; }
+.sea__stage.is-ready { opacity: 1; }
+.sea__plate { position: absolute; inset: 0; width: 100%; height: 100%; }
+.sea__ship { position: absolute; opacity: 0; will-change: opacity; }
+.sea__mist {
+  position: absolute; inset: -2px; opacity: 0.9; will-change: opacity;
+  background: linear-gradient(180deg, #eef5fa 0%, #f6f9fb 50%, #edf4f9 100%);
+}
+
+/* Inner pages (regions, profile, plan): a still photo of a container port in fog (Hong Kong),
+   behind a pale haze. Photo: SimplyArt4794 / Pexels, free to use.
+   The haze is thickest at the top, where the heading sits on the photo, and thins towards
+   the bottom so the sea shows between and behind the frosted panels. */
+.page-plan .sea, .page-regions .sea {
+  background: #e9f1f6 url("../assets/sea/port-1280.jpg") center 58% / cover no-repeat;
+}
+@media (min-width: 1400px), (min-resolution: 2dppx) and (min-width: 700px) {
+  .page-plan .sea, .page-regions .sea { background-image: url("../assets/sea/port-2560.jpg"); }
+}
+.page-plan .sea::after, .page-regions .sea::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(120% 70% at 50% 0%, rgba(246, 250, 252, 0.9), rgba(246, 250, 252, 0) 70%),
+    linear-gradient(180deg, rgba(243, 248, 251, 0.9) 0%, rgba(243, 248, 251, 0.74) 45%, rgba(238, 245, 249, 0.62) 100%);
+}

@@ -1,0 +1,18 @@
+# Only what the container needs (see Dockerfile). Never ship config.env: its secrets are set as
+# CloudBase Run environment variables instead.
+.git
+**/.DS_Store
+**/__pycache__
+**/*.pyc
+.tools
+.claude
+dist
+installer
+docs
+database
+scripts
+*.zip
+*.exe
+config.env
+backend/.venv
+backend/data/app.db*

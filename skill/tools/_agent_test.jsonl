@@ -1,0 +1,8 @@
+{"type":"chat","region":{"code":"vn","name":"越南"},"mode":"to_b","seller_country":"中国","language":"zh","message":"做储能 BMS 的，年营收 8000 万，想去越南，该不该去、去哪？","history":[]}
+{"type":"chat","region":{"code":"my","name":"马来西亚"},"mode":"to_b","seller_country":"中国","language":"zh","message":"我们是做跨境美妆的，马来西亚谁做过？有什么门槛？","history":[]}
+{"task_id":"t1","task_type":"market_entry","region":{"code":"vn","name":"越南"},"input":{"text":"做储能 BMS 的，年营收 8000 万，想去越南"},"callback_url":"http://127.0.0.1:8000/api/internal/analysis/t1/result"}
+{"task_id":"t2","task_type":"site_selection","region":{"code":"vn","name":"越南"},"input":{"text":"电子连接器","province":"海防"},"callback_url":""}
+{"task_id":"t3","task_type":"compliance_check","region":{"code":"vn","name":"越南"},"input":{"text":"跨境电商平台卖小家电"},"callback_url":""}
+{"task_id":"t4","task_type":"failure_cases","region":{"code":"vn","name":"越南"},"input":{"text":"光伏组件出口美国"},"callback_url":""}
+{"task_id":"t5","task_type":"case_benchmark","region":{"code":"my","name":"马来西亚"},"input":{"text":"茶饮连锁"},"callback_url":""}
+{"task_id":"t6","task_type":"market_snapshot","region":{"code":"my","name":"马来西亚"},"input":{},"callback_url":""}

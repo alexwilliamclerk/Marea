@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 423" width="658" height="423">
+<defs>
+<clipPath id="gba-map-panel">
+<rect x="0" y="0" width="658" height="280" rx="12"/>
+</clipPath>
+</defs>
+<rect x="0" y="0" width="658" height="280" rx="12" fill="#eaf3f9"/>
+<g clip-path="url(#gba-map-panel)">
+<path d="M-16 14 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M0 35 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M-16 56 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M0 77 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M-16 98 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M0 119 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M-16 140 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M0 161 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M-16 182 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M0 203 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M-16 224 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M0 245 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M-16 266 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+<path d="M0 287 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0 q8 -3.2 16 0 t16 0" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.85"/>
+</g>
+<path d="M210 243.81 A112 112 0 1 0 130 257.82 C147 238, 155 212, 158 184 Q162 166, 166 184 C169 212, 186 236, 210 243.81 Z" fill="#ffffff" opacity="0.94"/>
+<path d="M210 243.81 A112 112 0 1 0 130 257.82 C147 238, 155 212, 158 184 Q162 166, 166 184 C169 212, 186 236, 210 243.81 Z" fill="none" stroke="#1d5b86" stroke-width="1" opacity="0.38" stroke-linejoin="round"/>
+<text x="18" y="30" font-family="PingFang SC, sans-serif" font-size="13" font-weight="600" fill="#14233a" text-anchor="start">粤港澳大湾区</text>
+<text x="18" y="47" font-family="PingFang SC, sans-serif" font-size="11" font-weight="400" fill="#6a798f" text-anchor="start">11 座城市</text>
+<circle cx="150" cy="74" r="3" fill="#2a76ad"/>
+<text x="150" y="89.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">广州</text>
+<circle cx="224" cy="90" r="3" fill="#2a76ad"/>
+<text x="224" y="105.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">惠州</text>
+<circle cx="76" cy="108" r="3" fill="#2a76ad"/>
+<text x="76" y="123.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">肇庆</text>
+<circle cx="118" cy="108" r="3" fill="#2a76ad"/>
+<text x="118" y="123.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">佛山</text>
+<circle cx="190" cy="110" r="3" fill="#2a76ad"/>
+<text x="190" y="125.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">东莞</text>
+<circle cx="72" cy="154" r="3" fill="#2a76ad"/>
+<text x="72" y="169.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">江门</text>
+<circle cx="114" cy="154" r="3" fill="#2a76ad"/>
+<text x="114" y="169.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">中山</text>
+<circle cx="110" cy="192" r="3" fill="#2a76ad"/>
+<text x="110" y="207.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">珠海</text>
+<circle cx="220" cy="192" r="3" fill="#2a76ad"/>
+<text x="220" y="207.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">香港</text>
+<circle cx="118" cy="226" r="3" fill="#2a76ad"/>
+<text x="118" y="241.5" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="middle">澳门</text>
+<line x1="214" y1="148" x2="264" y2="148" stroke="#1d5b86" stroke-width="1.6"/>
+<circle cx="214" cy="148" r="7.5" fill="#fff" stroke="#1d5b86" stroke-width="1"/>
+<circle cx="214" cy="148" r="4" fill="#1d5b86"/>
+<text x="214" y="170" font-family="PingFang SC, sans-serif" font-size="12" font-weight="600" fill="#1d5b86" text-anchor="middle">深圳</text>
+<path d="M264 148 C350 148, 364 77, 456 77" fill="none" stroke="#1d5b86" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M461 77 L454.82 80.29 L457.15 77 L454.82 73.71 Z" fill="#1d5b86"/>
+<rect x="330.3" y="90.99" width="88" height="22" rx="11" fill="#fff" stroke="#b9cfe0" stroke-width="1"/>
+<text x="374.3" y="105.99" font-family="PingFang SC, sans-serif" font-size="11" font-weight="600" fill="#1d5b86" text-anchor="middle">每周一班直航</text>
+<path d="M264 148 C350 148, 364 203, 456 203" fill="none" stroke="#1d5b86" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M461 203 L454.82 206.29 L457.15 203 L454.82 199.71 Z" fill="#1d5b86"/>
+<rect x="352.3" y="172.64" width="44" height="22" rx="11" fill="#fff" stroke="#b9cfe0" stroke-width="1"/>
+<text x="374.3" y="187.64" font-family="PingFang SC, sans-serif" font-size="11" font-weight="600" fill="#1d5b86" text-anchor="middle">直航</text>
+<circle cx="264" cy="148" r="6.5" fill="#fff" stroke="#1d5b86" stroke-width="1.6"/>
+<circle cx="264" cy="148" r="2.4" fill="#1d5b86"/>
+<text x="272" y="128" font-family="PingFang SC, sans-serif" font-size="12" font-weight="600" fill="#14233a" text-anchor="start">深圳蛇口</text>
+<text x="272" y="179" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="400" fill="#6a798f" text-anchor="start">出发港</text>
+<rect x="472" y="40" width="170" height="74" rx="11" fill="#fff" stroke="#cfdde8" stroke-width="1"/>
+<text x="490" y="92" text-anchor="start">
+<tspan font-family="Georgia, serif" font-size="44" fill="#1d5b86">1</tspan>
+<tspan dx="5" font-family="PingFang SC, sans-serif" font-size="13" font-weight="500" fill="#3b4b62">天</tspan>
+</text>
+<line x1="544" y1="56" x2="544" y2="98" stroke="#dfe5ec" stroke-width="1"/>
+<text x="558" y="74" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#14233a" text-anchor="start">越南</text>
+<text x="558" y="94" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#3b4b62" text-anchor="start">海防</text>
+<rect x="472" y="166" width="170" height="74" rx="11" fill="#fff" stroke="#cfdde8" stroke-width="1"/>
+<text x="490" y="218" text-anchor="start">
+<tspan font-family="Georgia, serif" font-size="44" fill="#1d5b86">5</tspan>
+<tspan dx="5" font-family="PingFang SC, sans-serif" font-size="13" font-weight="500" fill="#3b4b62">天</tspan>
+</text>
+<line x1="544" y1="182" x2="544" y2="224" stroke="#dfe5ec" stroke-width="1"/>
+<text x="558" y="200" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#14233a" text-anchor="start">马来西亚</text>
+<text x="558" y="220" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#3b4b62" text-anchor="start">巴生港北港</text>
+<text x="642" y="267" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="400" fill="#98a4b5" text-anchor="end">示意图，不代表实际地理位置与比例</text>
+<rect x="0" y="296" width="208" height="126" rx="11" fill="#fff" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="16" y="296" width="28" height="3" rx="0" fill="#1d5b86"/>
+<text x="16" y="324" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="600" fill="#14233a" text-anchor="start">广东—越南贸易额</text>
+<text x="16" y="341" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="400" fill="#6a798f" text-anchor="start">2025 年</text>
+<text x="16" y="381" text-anchor="start">
+<tspan font-family="Georgia, serif" font-size="32" fill="#1d5b86">631</tspan>
+<tspan dx="7" font-family="PingFang SC, sans-serif" font-size="13" font-weight="500" fill="#14233a">亿美元</tspan>
+</text>
+<line x1="16" y1="393" x2="192" y2="393" stroke="#dfe5ec" stroke-width="1"/>
+<text x="16" y="410" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="start">占中越贸易总额的 21.3%</text>
+<rect x="225" y="296" width="208" height="126" rx="11" fill="#fff" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="241" y="296" width="28" height="3" rx="0" fill="#1d5b86"/>
+<text x="241" y="324" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="600" fill="#14233a" text-anchor="start">广东—东盟进出口</text>
+<text x="241" y="341" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="400" fill="#6a798f" text-anchor="start">2026 年前 10 个月</text>
+<text x="241" y="381" text-anchor="start">
+<tspan font-family="Georgia, serif" font-size="32" fill="#1d5b86">1.55</tspan>
+<tspan dx="7" font-family="PingFang SC, sans-serif" font-size="13" font-weight="500" fill="#14233a">万亿元</tspan>
+</text>
+<line x1="241" y1="393" x2="417" y2="393" stroke="#dfe5ec" stroke-width="1"/>
+<text x="241" y="410" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="start">增长 23.1%</text>
+<rect x="450" y="296" width="208" height="126" rx="11" fill="#fff" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="466" y="296" width="28" height="3" rx="0" fill="#1d5b86"/>
+<text x="466" y="324" font-family="PingFang SC, sans-serif" font-size="12.5" font-weight="600" fill="#14233a" text-anchor="start">深圳出海e站通</text>
+<text x="466" y="341" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="400" fill="#6a798f" text-anchor="start">累计服务出海企业</text>
+<text x="466" y="381" text-anchor="start">
+<tspan font-family="Georgia, serif" font-size="32" fill="#1d5b86">2000</tspan>
+<tspan dx="7" font-family="PingFang SC, sans-serif" font-size="13" font-weight="500" fill="#14233a">多家</tspan>
+</text>
+<line x1="466" y1="393" x2="642" y2="393" stroke="#dfe5ec" stroke-width="1"/>
+<text x="466" y="410" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="400" fill="#3b4b62" text-anchor="start">提供 70 类服务</text>
+</svg>

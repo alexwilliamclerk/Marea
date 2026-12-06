@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 658 238" width="658" height="238">
+<line x1="0" y1="104" x2="650" y2="104" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="0" y="102" width="142" height="4" fill="#0e2a44" rx="2"/>
+<rect x="0.5" y="124.5" width="141" height="141" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<line x1="71.0" y1="106" x2="71.0" y2="124" stroke="#0e2a44" stroke-width="1"/>
+<text x="14" y="151" font-size="13" fill="#0e2a44" font-family="Georgia, serif">01</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="36" y="151" font-size="15" fill="#14233a" font-weight="600">决赛与公测</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="14" y="171" font-size="11" fill="#6a798f">2026.12 至 2027.01</text>
+<line x1="14" y1="184" x2="128" y2="184" stroke="#dfe5ec" stroke-width="1"/>
+<circle cx="17" cy="201.8" r="2" fill="#0e2a44"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="26" y="206" font-size="12" fill="#3b4b62">知乎账号登录</text>
+<circle cx="17" cy="222.8" r="2" fill="#0e2a44"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="26" y="227" font-size="12" fill="#3b4b62">真实 Token 联调</text>
+<circle cx="17" cy="243.8" r="2" fill="#0e2a44"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="26" y="248" font-size="12" fill="#3b4b62">首批卖家访谈</text>
+<rect x="172" y="102" width="142" height="4" fill="#1d5b86" rx="2"/>
+<rect x="172.5" y="124.5" width="141" height="141" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<line x1="243.0" y1="106" x2="243.0" y2="124" stroke="#1d5b86" stroke-width="1"/>
+<text x="186" y="151" font-size="13" fill="#1d5b86" font-family="Georgia, serif">02</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="208" y="151" font-size="15" fill="#14233a" font-weight="600">验证使用</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="186" y="171" font-size="11" fill="#6a798f">2027 年一季度</text>
+<line x1="186" y1="184" x2="300" y2="184" stroke="#dfe5ec" stroke-width="1"/>
+<circle cx="189" cy="201.8" r="2" fill="#1d5b86"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="198" y="206" font-size="12" fill="#3b4b62">知乎内容冷启动</text>
+<circle cx="189" cy="222.8" r="2" fill="#1d5b86"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="198" y="227" font-size="12" fill="#3b4b62">两个产业带试点</text>
+<circle cx="189" cy="243.8" r="2" fill="#1d5b86"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="198" y="248" font-size="12" fill="#3b4b62">1000 份档案</text>
+<rect x="344" y="102" width="142" height="4" fill="#2a76ad" rx="2"/>
+<rect x="344.5" y="124.5" width="141" height="141" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<line x1="415.0" y1="106" x2="415.0" y2="124" stroke="#2a76ad" stroke-width="1"/>
+<text x="358" y="151" font-size="13" fill="#2a76ad" font-family="Georgia, serif">03</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="380" y="151" font-size="15" fill="#14233a" font-weight="600">验证付费</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="358" y="171" font-size="11" fill="#6a798f">2027 年二、三季度</text>
+<line x1="358" y1="184" x2="472" y2="184" stroke="#dfe5ec" stroke-width="1"/>
+<circle cx="361" cy="201.8" r="2" fill="#2a76ad"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="370" y="206" font-size="12" fill="#3b4b62">机构版 4 家</text>
+<circle cx="361" cy="222.8" r="2" fill="#2a76ad"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="370" y="227" font-size="12" fill="#3b4b62">服务商 5 家</text>
+<circle cx="361" cy="243.8" r="2" fill="#2a76ad"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="370" y="248" font-size="12" fill="#3b4b62">专业版上线</text>
+<line x1="518" y1="104" x2="642" y2="104" stroke="#8fbbd9" stroke-width="4" stroke-dasharray="10 6" stroke-linecap="butt"/>
+<path d="M646 98 l9 6 l-9 6" fill="none" stroke="#8fbbd9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="516.5" y="124.5" width="141" height="141" fill="#f4f7fa" rx="12" stroke="#c3d0dc" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="587.0" y1="106" x2="587.0" y2="124" stroke="#c3d0dc" stroke-width="1"/>
+<text x="530" y="151" font-size="13" fill="#2a76ad" font-family="Georgia, serif">04</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="552" y="151" font-size="15" fill="#14233a" font-weight="600">复制</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="530" y="171" font-size="11" fill="#6a798f">2027 年四季度起</text>
+<line x1="530" y1="184" x2="644" y2="184" stroke="#d5dee7" stroke-width="1"/>
+<circle cx="533" cy="201.8" r="2" fill="#2a76ad"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="542" y="206" font-size="12" fill="#3b4b62">补齐马来西亚内容</text>
+<circle cx="533" cy="222.8" r="2" fill="#2a76ad"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="542" y="227" font-size="12" fill="#3b4b62">第三个市场</text>
+<circle cx="533" cy="243.8" r="2" fill="#2a76ad"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="542" y="248" font-size="12" fill="#3b4b62">英文与西语推广</text>
+<rect x="87.5" y="36.5" width="139" height="43" fill="#fbf3e8" rx="10" stroke="#ecd3b0" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="157.0" y="53" font-size="10.5" fill="#c8873a" font-weight="600" text-anchor="middle" letter-spacing="0.5">关口 1</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="157.0" y="70" font-size="12" fill="#14233a" font-weight="600" text-anchor="middle">公测上线</text>
+<line x1="157.0" y1="80" x2="157.0" y2="95" stroke="#c8873a" stroke-width="1"/>
+<path d="M157.0 95.5 L165.5 104 L157.0 112.5 L148.5 104Z" fill="#c8873a" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<rect x="259.5" y="36.5" width="139" height="43" fill="#fbf3e8" rx="10" stroke="#ecd3b0" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="329.0" y="53" font-size="10.5" fill="#c8873a" font-weight="600" text-anchor="middle" letter-spacing="0.5">关口 2</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="329.0" y="70" font-size="12" fill="#14233a" font-weight="600" text-anchor="middle">计划激活率达到 30%</text>
+<line x1="329.0" y1="80" x2="329.0" y2="95" stroke="#c8873a" stroke-width="1"/>
+<path d="M329.0 95.5 L337.5 104 L329.0 112.5 L320.5 104Z" fill="#c8873a" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+<rect x="431.5" y="36.5" width="139" height="43" fill="#fbf3e8" rx="10" stroke="#ecd3b0" stroke-width="1"/>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="501.0" y="53" font-size="10.5" fill="#c8873a" font-weight="600" text-anchor="middle" letter-spacing="0.5">关口 3</text>
+<text font-family="&quot;PingFang SC&quot;, sans-serif" x="501.0" y="70" font-size="12" fill="#14233a" font-weight="600" text-anchor="middle">两项收入有真实收款</text>
+<line x1="501.0" y1="80" x2="501.0" y2="95" stroke="#c8873a" stroke-width="1"/>
+<path d="M501.0 95.5 L509.5 104 L501.0 112.5 L492.5 104Z" fill="#c8873a" stroke="#ffffff" stroke-width="2" stroke-linejoin="round"/>
+</svg>

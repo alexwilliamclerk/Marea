@@ -1,0 +1,340 @@
+/* ───────── Header ───────── */
+.header {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  transition: background 0.4s, box-shadow 0.4s, backdrop-filter 0.4s;
+}
+.header.is-stuck {
+  background: rgba(251, 252, 253, 0.72);
+  -webkit-backdrop-filter: blur(18px) saturate(1.3);
+  backdrop-filter: blur(18px) saturate(1.3);
+  box-shadow: 0 1px 0 var(--line);
+}
+.header__inner {
+  width: min(1400px, 100% - 48px); margin-inline: auto; height: 72px;
+  /* The links take the room between the wordmark and the buttons, centred in it. */
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 24px;
+}
+.brand { display: inline-flex; align-items: center; gap: 10px; justify-self: start; }
+.brand__mark { width: 31px; height: 31px; color: var(--ink); }
+.brand__name { font-family: var(--serif-latin); font-size: 32px; line-height: 1; letter-spacing: -0.01em; }
+
+.nav { display: flex; justify-content: center; gap: 6px; }
+/* js/header.js adds .header--centred when the links fit centred on the page with equal room on both sides. */
+@media (min-width: 1280px) {
+  .header--centred .header__inner { grid-template-columns: 1fr auto 1fr; }
+}
+.nav a {
+  position: relative; padding: 9px 15px; border-radius: 999px;
+  font-size: 17.5px; color: var(--ink-2); transition: color 0.2s, background 0.2s;
+}
+.nav a:hover { color: var(--ink); background: rgba(20, 35, 58, 0.05); }
+.nav a { display: inline-flex; align-items: center; gap: 6px; }
+.nav a.is-active, .nav a[aria-current="page"] { color: var(--ink); }
+.nav a[aria-current="page"] { font-weight: 500; }
+.nav a[aria-current="page"]::after,
+.nav a.is-active::after {
+  content: ""; position: absolute; left: 50%; bottom: 1px; width: 4px; height: 4px; margin-left: -2px;
+  border-radius: 50%; background: var(--accent);
+}
+
+.nav__count { font-size: 13.5px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--ink-4); }
+.nav__count:empty { display: none; }
+.header__actions { display: flex; align-items: center; gap: 18px; justify-self: end; }
+.lang button, .account__login, .nav a { white-space: nowrap; }
+.lang { display: flex; align-items: center; gap: 2px; }
+/* The top bar's own button (Sign up) is a size up from the page's small buttons. */
+.account .btn--sm { height: 42px; padding: 0 19px; font-size: 16px; }
+.lang button {
+  padding: 6px 8px; border-radius: 8px; font-size: 15.5px; font-weight: 500; letter-spacing: 0.02em;
+  color: var(--ink-3); transition: color 0.2s;
+}
+.lang button:hover { color: var(--ink-2); }
+.lang button[aria-pressed="true"] { color: var(--ink); }
+.lang button + button { position: relative; margin-left: 6px; }
+.lang button + button::before { content: ""; position: absolute; left: -4px; top: 50%; width: 1px; height: 11px; margin-top: -5px; background: var(--line-strong); }
+
+.account { display: flex; align-items: center; gap: 8px; position: relative; }
+.account__login { padding: 8px 12px; border-radius: 999px; font-size: 17.5px; font-weight: 500; color: var(--ink-2); transition: color 0.2s; }
+.account__login:hover { color: var(--ink); }
+.avatar {
+  display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%;
+  background: linear-gradient(150deg, #dcecf6, #b5d5e8); color: var(--ink);
+  font-size: 13.5px; font-weight: 600; letter-spacing: 0.02em;
+  box-shadow: 0 0 0 1px rgba(20, 35, 58, 0.08); transition: box-shadow 0.2s;
+}
+.avatar:hover, .avatar[aria-expanded="true"] { box-shadow: 0 0 0 1px rgba(20, 35, 58, 0.08), 0 0 0 4px rgba(29, 91, 134, 0.14); }
+.menu {
+  position: absolute; right: 0; top: calc(100% + 12px); min-width: 230px; padding: 8px;
+  background: var(--surface-strong); border-radius: var(--radius); box-shadow: var(--shadow-pop);
+  -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
+  animation: swap 0.3s var(--ease) both;
+}
+.menu__who { padding: 10px 12px 12px; border-bottom: 1px solid var(--line); margin-bottom: 6px; }
+.menu__who strong { display: block; font-size: 14.5px; font-weight: 600; }
+.menu__who span { display: block; font-size: 13px; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; }
+.menu__item { display: block; width: 100%; padding: 9px 12px; border-radius: 10px; font-size: 14px; text-align: left; color: var(--ink-2); }
+.menu__item:hover { background: rgba(20, 35, 58, 0.05); color: var(--ink); }
+.menu__item--out { margin-top: 6px; border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; padding-top: 12px; }
+
+.menu-btn { display: none; width: 40px; height: 40px; border-radius: 50%; place-items: center; align-content: center; gap: 6px; }
+.menu-btn span { display: block; width: 18px; height: 1.5px; background: var(--ink); border-radius: 2px; transition: transform 0.3s var(--ease); }
+.menu-btn[aria-expanded="true"] span:first-child { transform: translateY(3.75px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] span:last-child { transform: translateY(-3.75px) rotate(-45deg); }
+
+/* ───────── Hero ───────── */
+.hero {
+  position: relative; min-height: 100svh;
+  display: grid; align-items: start; justify-items: center;
+  padding: clamp(112px, 13vh, 180px) 24px 132px; text-align: center;
+}
+/* On a desktop screen with room for it, the title, the switches and the ask bar sit in the middle
+   of the first screen, raised 4% of the screen height. The suggestion
+   chips hang under the ask bar outside that block: they wrap to a different number of rows per
+   market / model, and counting them would make the title jump when either is switched. */
+@media (min-width: 561px) and (min-height: 761px) {
+  /* Centred 4% of the screen height above the middle (8vh more padding below than above). */
+  .hero { align-items: center; padding-top: 96px; padding-bottom: calc(96px + 8vh); }
+  .hero__ask { position: relative; }
+  .hero__ask > .chips { position: absolute; top: calc(100% + 18px); left: 0; right: 0; }
+  /* The scroll cue keeps clear of the chips: lower and shorter, and left out under 900 px tall. */
+  .hero .hero__scroll { bottom: 16px; gap: 8px; }
+  .hero .hero__scroll i { height: 28px; }
+}
+@media (min-width: 561px) and (min-height: 761px) and (max-height: 899px) {
+  .hero .hero__scroll { display: none; }
+}
+/* 1280–1439 px: a little less space between the links and buttons so Spanish and English fit. */
+@media (min-width: 1280px) and (max-width: 1439px) {
+  .nav { gap: 2px; }
+  .nav a { padding-inline: 10px; }
+  .header__actions { gap: 12px; }
+}
+.hero__inner { width: min(940px, 100%); display: grid; justify-items: center; }
+.hero__title { margin-top: 26px; font-size: clamp(50px, 8.4vw, 116px); line-height: 0.96; letter-spacing: -0.022em; }
+:lang(zh) .hero__title { font-size: clamp(40px, 6.6vw, 92px); line-height: 1.18; letter-spacing: 0.02em; }
+.hero__lead { margin-top: 26px; max-width: 620px; font-size: clamp(16px, 1.35vw, 18.5px); line-height: 1.65; color: var(--ink-2); text-wrap: pretty; }
+
+.hero__ask { width: min(720px, 100%); margin-top: 40px; display: grid; justify-items: center; gap: 18px; }
+.hero__switch { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
+.askbar {
+  width: 100%; display: flex; align-items: center; gap: 12px; height: 66px; padding: 0 9px 0 24px;
+  border-radius: 999px; background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 0 0 1px rgba(20, 35, 58, 0.07), 0 30px 60px -30px rgba(18, 62, 104, 0.45), 0 2px 6px -2px rgba(20, 35, 58, 0.06);
+  -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+  transition: box-shadow 0.3s, background 0.3s;
+}
+.askbar:focus-within { background: #fff; box-shadow: 0 0 0 1px rgba(29, 91, 134, 0.4), 0 0 0 5px rgba(29, 91, 134, 0.1), 0 30px 60px -30px rgba(18, 62, 104, 0.5); }
+.askbar__icon { flex: none; color: var(--accent); }
+.askbar__icon svg { width: 20px; height: 20px; }
+.askbar__input { flex: 1; min-width: 0; height: 100%; border: 0; background: none; font-size: 17px; text-overflow: ellipsis; }
+.askbar__input::placeholder { color: var(--ink-4); }
+.askbar__send {
+  flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
+  background: var(--ink); color: #fff; transition: transform 0.25s var(--ease), background 0.2s;
+}
+.askbar__send:hover { background: #0c182b; transform: scale(1.05); }
+.askbar__send svg { width: 20px; height: 20px; }
+
+.hero__scroll {
+  position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%);
+  display: grid; justify-items: center; gap: 12px;
+  font-size: 11.5px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink);
+}
+/* The first screen shows the sea through a light haze: small text and chips need more weight there. */
+.hero .eyebrow { color: var(--ink-2); }
+.hero__lead { color: var(--ink); }
+.hero .chip { background: rgba(255, 255, 255, 0.72); border-color: rgba(20, 35, 58, 0.12); color: var(--ink); }
+.hero .chip:hover { background: #fff; }
+.hero__scroll i { display: block; width: 1px; height: 42px; background: linear-gradient(var(--ink-2), transparent); transform-origin: top; animation: plumb 2.6s var(--ease) infinite; }
+@keyframes plumb { 0% { transform: scaleY(0); opacity: 0; } 35% { opacity: 1; } 100% { transform: scaleY(1); opacity: 0; } }
+
+/* ───────── Sections ───────── */
+.section { padding: clamp(96px, 15vh, 190px) 0; }
+.section--tight { padding-top: 0; }
+.section__head { display: grid; gap: 22px; justify-items: start; margin-bottom: clamp(40px, 6vh, 72px); }
+.section__head h2 { font-size: clamp(38px, 5.4vw, 76px); max-width: 15em; }
+:lang(zh) .section__head h2 { font-size: clamp(32px, 4.2vw, 58px); }
+.section__head--center { justify-items: center; text-align: center; }
+.section__sub { max-width: 560px; font-size: 17px; line-height: 1.65; color: var(--ink-2); text-wrap: pretty; }
+
+/* No haze behind copy that sits on the photo: it relies on darker ink instead. */
+.section__sub, .market__blurb { color: var(--ink); }
+.section__head .eyebrow { color: var(--ink-2); }
+
+/* Guard against anything decorative widening the page (that would stretch the
+   fixed header on phones). */
+main, .finale { overflow-x: clip; }
+
+/* ───────── Markets ───────── */
+.market { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.market__intro { display: grid; gap: 34px; justify-items: start; padding-top: 6px; }
+.market__name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; font-family: var(--serif); font-weight: 400; font-size: clamp(64px, 9vw, 132px); line-height: 0.92; letter-spacing: -0.03em; }
+.market__name em { font-size: 0.24em; font-style: italic; letter-spacing: 0; color: var(--accent); font-family: "Noto Serif", serif; } /* covers Vietnamese diacritics */
+:lang(zh) .market__name { font-family: var(--serif-zh); font-weight: 600; font-size: clamp(56px, 7.6vw, 112px); letter-spacing: 0.02em; line-height: 1.05; }
+.market__blurb { margin-top: 26px; max-width: 480px; font-size: 17.5px; line-height: 1.7; color: var(--ink-2); text-wrap: pretty; }
+
+.market__facts { padding: 26px 30px 24px; }
+.market__facts-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-bottom: 14px; }
+.facts > div { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 17px 0; border-top: 1px solid var(--line); }
+.facts dt { font-size: 13.5px; color: var(--ink-3); padding-top: 3px; }
+.facts dd { font-size: 17px; line-height: 1.45; color: var(--ink); }
+.market__facts .fineprint { padding-top: 16px; border-top: 1px solid var(--line); }
+
+.quick { margin-top: clamp(24px, 4vw, 40px); padding: 10px; }
+
+/* ───────── Playbook ───────── */
+.playbook { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+/* The heading scrolls with the steps (no sticky), and is nudged down so its first
+   line sits level with the first step's title. */
+.playbook__head { margin-bottom: 0; padding-top: 26px; }
+.playbook__head h2 { font-size: clamp(32px, 3.7vw, 52px); }  /* Baskervville is wider than the old display face */
+:lang(zh) .playbook__head h2 { font-size: clamp(30px, 3.6vw, 50px); }
+.playbook__switch { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+
+.steps { padding: 4px 32px; }
+.step { display: grid; grid-template-columns: 52px 1fr; gap: 8px; padding: 20px 0; }
+.step + .step { border-top: 1px solid var(--line); }
+.step__n { font-family: var(--serif-latin); font-size: 25px; line-height: 1.15; color: var(--ink-4); font-style: italic; }
+.step__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 20px; }
+.step__title { font-family: var(--serif); font-weight: 400; font-size: 25px; line-height: 1.15; letter-spacing: -0.01em; }
+:lang(zh) .step__title { font-family: var(--serif-zh); font-weight: 600; font-size: 21px; letter-spacing: 0.02em; line-height: 1.3; }
+.step__desc { margin-top: 5px; font-size: 15px; line-height: 1.55; color: var(--ink-2); max-width: 540px; }
+.step__note { margin-top: 9px; display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; font-size: 14px; line-height: 1.5; color: var(--ink-2); max-width: 560px; }
+.step__note .tag { margin-top: 1px; }
+.step__ask { flex: none; font-size: 13.5px; }
+.step__ask[aria-expanded="true"] svg { transform: rotate(90deg); }
+.step__ask svg { transition: transform 0.3s var(--ease); }
+.step__quick { margin-top: 14px; border-radius: 22px; background: rgba(255, 255, 255, 0.6); box-shadow: inset 0 0 0 1px var(--line); padding: 8px; animation: swap 0.45s var(--ease) both; }
+
+/* ───────── Statement ───────── */
+/* A full screen of open water with the line in the middle, so the playbook above and the
+   advisor below are both out of sight while it is being read. */
+.statement { min-height: 100svh; display: grid; align-content: center; padding: clamp(60px, 14vh, 170px) 0; text-align: center; }
+.statement__text {
+  font-family: var(--serif); font-size: clamp(36px, 6vw, 88px); line-height: 1.06; letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.statement__text em { font-style: italic; color: #174a70; }
+:lang(zh) .statement__text { word-break: keep-all; overflow-wrap: anywhere; font-family: var(--serif-zh); font-weight: 600; font-size: clamp(30px, 4.6vw, 66px); line-height: 1.35; letter-spacing: 0.03em; }
+:lang(zh) .statement__text em { font-style: normal; }
+
+/* ───────── Features ───────── */
+.features { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto auto 1fr; padding: 38px 40px; }
+.feature { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start; }
+.feature h3 { text-wrap: balance; }
+.feature { padding: 6px 36px 6px 0; }
+.feature + .feature { padding-left: 36px; border-left: 1px solid var(--line-strong); }
+.feature__n { font-family: var(--serif-latin); font-style: italic; font-size: 20px; color: var(--accent); }
+.feature h3 { margin-top: 14px; font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1.15; letter-spacing: -0.01em; }
+:lang(zh) .feature h3 { font-family: var(--serif-zh); font-weight: 600; font-size: 23px; letter-spacing: 0.02em; line-height: 1.35; }
+.feature p { margin-top: 12px; font-size: 15.5px; line-height: 1.65; color: var(--ink-2); }
+
+/* ───────── Closing ───────── */
+/* The last screen is deliberately empty below the buttons: this is where the whole photo is on show. */
+.finale { min-height: 100svh; display: flex; flex-direction: column; }
+.cta { flex: 1; padding: clamp(120px, 17vh, 190px) 0 38vh; text-align: center; }
+.cta__title { font-size: clamp(40px, 6.6vw, 96px); }
+:lang(zh) .cta__title { font-size: clamp(32px, 4.8vw, 68px); }
+.cta__actions { margin-top: 40px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+/* ───────── Footer ───────── */
+.footer { padding: 40px 0 28px; background: linear-gradient(rgba(251, 252, 253, 0), rgba(251, 252, 253, 0.88) 55%); }
+.footer__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 28px; padding-right: 64px; font-size: 13.5px; color: var(--ink-2); } /* clear of the round chat button */
+.footer__brand { display: flex; align-items: baseline; gap: 14px; }
+.footer__brand .brand__name { font-size: 22px; color: var(--ink); }
+.footer__nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.footer__nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.footer__meta { display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--ink-3); }
+.footer__meta a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+
+/* ───────── Responsive ───────── */
+@media (max-width: 960px) {
+  .market, .playbook { grid-template-columns: 1fr; }
+  .playbook__head { padding-top: 0; margin-bottom: 36px; }
+  .features { grid-template-columns: 1fr; grid-template-rows: none; gap: 0; padding: 12px 26px; }
+  .feature { display: block; grid-row: auto; }
+  .feature, .feature + .feature { padding: 26px 0; border-left: 0; }
+  .feature + .feature { border-top: 1px solid var(--line-strong); }
+}
+/* Below 1280 px the six pages fold into the menu button: Spanish and English labels need that much room.
+   (The on-page dock, css/dock.css, still shows from 1100 px.) */
+@media (max-width: 1279px) {
+  .header__inner { grid-template-columns: auto 1fr; height: 64px; }
+  .menu-btn { display: grid; }
+  .nav {
+    position: absolute; left: 12px; right: 12px; top: 68px; flex-direction: column; gap: 2px; padding: 10px;
+    background: var(--surface-strong); border-radius: var(--radius); box-shadow: var(--shadow-pop);
+    -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
+    opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity 0.25s, transform 0.25s var(--ease), visibility 0.25s;
+  }
+  /* visibility switches at once on opening, so Tab can reach the links straight away */
+  .nav.is-open { opacity: 1; visibility: visible; transform: none; transition: opacity 0.25s, transform 0.25s var(--ease), visibility 0s; }
+  .nav a.is-active, .nav a[aria-current="page"] { background: rgba(20, 35, 58, 0.06); color: var(--ink); font-weight: 500; }
+  .nav a { padding: 13px 14px; font-size: 16px; border-radius: 12px; }
+  .nav a.is-active::after, .nav a[aria-current="page"]::after { display: none; }
+  .header__actions { gap: 8px; }
+}
+@media (max-width: 560px) {
+  .container { width: calc(100% - 36px); }
+  .header__inner { width: calc(100% - 28px); gap: 8px; }
+  /* Baskervville's wordmark is wider: keep the menu button on screen next to "Registrarse". */
+  .brand__name { font-size: 22px; }
+  .brand { gap: 8px; }
+  .header__actions { gap: 6px; }
+  .lang button { padding: 6px 4px; }
+  .lang button + button { margin-left: 4px; }
+  .account .btn { height: 34px; padding: 0 13px; font-size: 13px; }
+  .hero { padding: 112px 18px 64px; }
+  .hero__scroll { display: none; }
+  .hero .eyebrow::before, .hero .eyebrow::after { display: none; }
+  .hero .eyebrow { letter-spacing: 0.16em; text-align: center; }
+  .askbar { height: 58px; padding-left: 18px; }
+  .askbar__send { width: 42px; height: 42px; }
+  .askbar__input { font-size: 16px; }
+  .chip { font-size: 13px; }
+  .market__facts { padding: 20px 20px 18px; }
+  .facts > div { grid-template-columns: 1fr; gap: 3px; padding: 14px 0; }
+  .steps { padding: 2px 20px; }
+  .step { grid-template-columns: 1fr; gap: 4px; padding: 18px 0; }
+  .step__note { grid-template-columns: 1fr; gap: 8px; justify-items: start; }
+}
+
+/* Chinese paragraphs: no one- or two-character last lines. */
+:lang(zh) .market__blurb, :lang(zh) .step__note > span:last-child, :lang(zh) .peers-band__lead { text-wrap: balance; }
+
+/* ───────── Short screens (Windows laptops at 125–150% scaling: ~1280x585, ~1093x490) ─────────
+   The hero's ask bar stays on the first screen: the headline follows the screen's height and the
+   spacing tightens. Tall screens are unaffected. */
+@media (max-height: 760px) and (min-width: 561px) {
+  .hero { padding-top: max(92px, 12vh); padding-bottom: 40px; }
+  .hero__title { margin-top: 16px; font-size: clamp(42px, min(8.4vw, 13vh), 116px); }
+  :lang(zh) .hero__title { font-size: clamp(36px, min(6.6vw, 11vh), 92px); }
+  .hero__lead { margin-top: 16px; }
+  .hero__ask { margin-top: 24px; gap: 12px; }
+  .hero__scroll { display: none; }
+  .section { padding: clamp(64px, 11vh, 120px) 0; }
+  .section__head { margin-bottom: clamp(28px, 5vh, 56px); }
+  .statement { min-height: 80svh; }
+}
+@media (max-height: 560px) and (min-width: 561px) {
+  .hero .eyebrow { display: none; }
+  .hero__title { margin-top: 0; }
+  .askbar { height: 58px; }
+}
+
+/* Below 1280px: the menu scrolls if it is taller than the screen, and on a short wide screen
+   it becomes two columns (pages of this site on the left, other pages on the right) so it all shows. */
+@media (max-width: 1279px) {
+  .nav { max-height: calc(100svh - 80px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+  .header:has(.nav.is-open) { z-index: 61; }   /* above the round support button */
+}
+@media (max-width: 1279px) and (min-width: 561px) and (max-height: 640px) {
+  .nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(3, auto); grid-auto-flow: column; }
+  .nav a { padding-block: 10px; }
+}
+/* "Log in" fits next to the language switch and "Sign up" down to 761px (Spanish is the widest). */
+@media (max-width: 760px) {
+  .account__login { display: none; }
+}
+.step__quick { scroll-margin-bottom: 16px; }

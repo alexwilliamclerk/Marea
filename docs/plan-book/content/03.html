@@ -1,0 +1,64 @@
+<section class="chapter" id="s3" data-num="3" data-title="与知乎生态的结合" data-close="AI 负责匹配和组织，依据来自真人经验和可核对的事实，AI 写的内容在页面上明确标注。">
+
+<p class="lead">Marea 把知乎上的出海经验从“读”变成“用”，再把读者带回原文和作者。知乎在产品里是经验来源、回答引擎和增长渠道，不是外挂的搜索框。</p>
+
+<h2 id="s3-1"><span class="n">3.1</span>已经接入的知乎开放能力</h2>
+
+<table class="t" data-caption="已接入的知乎开放能力及其在产品里的用法">
+  <colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+  <thead><tr><th>知乎开放能力</th><th>在 Marea 里的用法</th></tr></thead>
+  <tbody>
+    <tr><td>知乎搜索</td><td>计划页和同路人页的“知乎经验”：按市场、品类、销售模式和大湾区城市组合检索，按赞同数排序；卡片显示标题、摘要、作者和赞同数，点开回到知乎原文</td></tr>
+    <tr><td>知乎搜索</td><td>智能顾问回答时，在本地资料之外补充知乎讨论作为出处</td></tr>
+    <tr><td>知乎直答（快速、深度思考、Agent 三种模式）</td><td>智能顾问的一种引擎，回答附知乎上的相关讨论</td></tr>
+    <tr><td>用户自己的知乎 / 看山 Token</td><td>用户填入自己的 Token，用自己的额度；Token 只存在浏览器里，后端不保存、不写日志</td></tr>
+    <tr><td>离线精选</td><td>没有密钥时，显示 22 条标题和链接经过核对的知乎讨论，页面照常可用</td></tr>
+  </tbody>
+</table>
+
+<div class="callout warm"><span class="lab">验证状态</span><p>知乎搜索和知乎直答在填入知乎 / 看山 Token 后启用；线上环境不内置平台密钥，没有 Token 时显示离线精选。这两项按官方文档实现，并用模拟服务器端到端测通，真实 Token 的联调安排在决赛前（见 7.3）。</p></div>
+
+<h2 id="s3-2"><span class="n">3.2</span>给知乎生态三方带来的价值</h2>
+
+<figure class="fig" data-fig="zhihu-value" data-caption="知乎生态三方：从“今天在知乎”到“有了 Marea”" data-ph="260"></figure>
+
+
+<p data-keep-next data-after-fig>这和知乎公开表达的方向一致。周源在 2026 年新知青年大会上说：</p>
+
+<blockquote class="pull" data-keep-next>
+  <p><span class="q">“</span>AI 时代仍然需要新知。而新知来自真实的人。<span class="q">”</span></p>
+  <cite>周源 · 2026 年新知青年大会（<a href="https://news.qq.com/rain/a/20260516A08SOH00">腾讯新闻</a>）</cite>
+</blockquote>
+
+<p>Marea 的分工正是如此：AI 负责匹配和组织，依据来自真人经验和可核对的事实，AI 写的内容在页面上明确标注。</p>
+
+<h2 id="s3-3"><span class="n">3.3</span>下一步：从“引用知乎”到“回流知乎”</h2>
+
+<table class="t" data-caption="下一步的四项知乎能力接入计划">
+  <colgroup><col style="width:17%"><col style="width:16%"><col style="width:49%"><col style="width:18%"></colgroup>
+  <thead><tr><th>计划</th><th>用到的知乎能力</th><th>给生态带来什么</th><th>时间</th></tr></thead>
+  <tbody>
+    <tr><td>知乎账号登录</td><td>OAuth</td><td>档案和计划跟随知乎账号，知乎用户一步进入</td><td>决赛前</td></tr>
+    <tr><td>出海热点雷达</td><td>热榜、全网搜索</td><td>越南、马来西亚的政策和市场动态，按用户的品类筛选</td><td>2027 年一季度</td></tr>
+    <tr><td>计划复盘回流</td><td>发布能力</td><td>用户完成一个阶段后，把复盘整理成回答草稿，由本人确认、以本人名义发布，成为新的真人经验</td><td>2027 年二季度</td></tr>
+    <tr><td>找到答主</td><td>作者主页</td><td>把意向明确的出海卖家引向有经验的答主</td><td>2027 年二季度</td></tr>
+  </tbody>
+</table>
+
+<p>复盘回流只在用户逐条确认后发布，不批量发布，不代替用户发言。</p>
+
+<figure class="fig" data-fig="zhihu-flywheel" data-caption="知乎生态飞轮：三环已上线，回流一环在计划中" data-ph="320"></figure>
+
+<p data-after-fig>前三环已经上线；虚线的回流一环接通后，Marea 就从知乎内容的使用者变成知乎内容的来源之一。</p>
+
+<h2 id="s3-4"><span class="n">3.4</span>用三个数字衡量生态价值</h2>
+
+<ul class="labeled wide">
+  <li><strong>原文点击率</strong><span>打开计划页的用户里，点开至少一条知乎原文的比例。</span></li>
+  <li><strong>知乎来源覆盖率</strong><span>智能顾问的回答里，带知乎来源的比例。</span></li>
+  <li><strong>回流内容数</strong><span>用户经 Marea 整理后发回知乎的复盘数量。</span></li>
+</ul>
+
+<p>这三个数字从公测第一天开始统计，按月公开。</p>
+
+</section>

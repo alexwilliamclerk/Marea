@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 570" width="658" height="570" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" role="img">
+<rect x="0" y="0" width="658" height="108" fill="#0e2a44" rx="12"/>
+<text x="24" y="31" font-size="10.5" fill="#86b7da" font-weight="600" letter-spacing="2.4">MAREA</text>
+<text x="24" y="63" font-size="22" fill="#ffffff" font-weight="600">卖家免费使用</text>
+<text x="24" y="88" font-size="10.5" fill="#b7cbdd">默认的 AI 引擎在用户浏览器里运行，免费用户不产生推理费用</text>
+<rect x="362" y="27" width="76" height="38" fill="#ffffff" rx="10" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1"/>
+<text x="400" y="51" font-size="14" fill="#ffffff" font-weight="500" text-anchor="middle">档案</text>
+<line x1="443" y1="46" x2="454" y2="46" stroke="#8fb3d2" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M449,42 L455,46 L449,50" fill="none" stroke="#8fb3d2" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="460" y="27" width="76" height="38" fill="#ffffff" rx="10" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1"/>
+<text x="498" y="51" font-size="14" fill="#ffffff" font-weight="500" text-anchor="middle">计划</text>
+<line x1="541" y1="46" x2="552" y2="46" stroke="#8fb3d2" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M547,42 L553,46 L547,50" fill="none" stroke="#8fb3d2" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="558" y="27" width="76" height="38" fill="#ffffff" rx="10" fill-opacity="0.09" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1"/>
+<text x="596" y="51" font-size="14" fill="#ffffff" font-weight="500" text-anchor="middle">任务</text>
+<text x="498" y="88" font-size="10.5" fill="#b7cbdd" text-anchor="middle">计划里的每项任务都是一个服务需求</text>
+<line x1="26" y1="158" x2="26" y2="120" stroke="#1d5b86" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M21.8,121.5 L26,114 L30.2,121.5" fill="none" stroke="#1d5b86" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="143" font-size="11.5" fill="#3b4b62">机构为会员企业买单</text>
+<rect x="0.5" y="164.5" width="207" height="351" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text x="18" y="197" font-size="15" fill="#2a76ad" font-family="Baskerville, Baskervville, Georgia, serif">01</text>
+<text x="44" y="197" font-size="16" fill="#14233a" font-weight="600">机构版</text>
+<rect x="10" y="214" width="188" height="66" fill="#f4f7fa" rx="8"/>
+<text x="22" y="236" font-size="11.5" fill="#3b4b62">每家每年</text>
+<rect x="152" y="223" width="34" height="18" fill="#fbf3e8" rx="9" stroke="#c8873a" stroke-width="1"/>
+<text x="169" y="236" font-size="10.5" fill="#a9691c" font-weight="600" text-anchor="middle">计划</text>
+<text x="22" y="266" fill="#14233a" xml:space="preserve">
+<tspan font-family="Baskerville, Baskervville, Georgia, serif" font-size="27">3</tspan>
+<tspan font-size="14" font-weight="500"> 万至 </tspan>
+<tspan font-family="Baskerville, Baskervville, Georgia, serif" font-size="27">5</tspan>
+<tspan font-size="14" font-weight="500"> 万元</tspan>
+</text>
+<text x="18" y="306" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">谁付费</text>
+<text x="18" y="326" font-size="12" fill="#14233a" font-weight="500">商协会、产业带管理方、</text>
+<text x="18" y="345" font-size="12" fill="#14233a" font-weight="500">园区、出海服务平台</text>
+<text x="18" y="374" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">买到什么</text>
+<text x="18" y="394" font-size="12" fill="#3b4b62">以机构名义给会员企业</text>
+<text x="18" y="413" font-size="12" fill="#3b4b62">提供“出海体检”</text>
+<circle cx="21" cy="428" r="1.6" fill="#2a76ad"/>
+<text x="30" y="432" font-size="12" fill="#3b4b62">专属入口</text>
+<circle cx="21" cy="447" r="1.6" fill="#2a76ad"/>
+<text x="30" y="451" font-size="12" fill="#3b4b62">按产业带定制的品类模板</text>
+<circle cx="21" cy="466" r="1.6" fill="#2a76ad"/>
+<text x="30" y="470" font-size="12" fill="#3b4b62">会员出海意向的汇总看板</text>
+<line x1="18" y1="482" x2="190" y2="482" stroke="#dfe5ec" stroke-width="1"/>
+<text x="18" y="502" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">启动时间</text>
+<text x="190" y="502" font-size="11.5" fill="#14233a" font-weight="500" text-anchor="end">2027 年一季度试点</text>
+<line x1="251" y1="158" x2="251" y2="120" stroke="#1d5b86" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M246.8,121.5 L251,114 L255.2,121.5" fill="none" stroke="#1d5b86" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="265" y="143" font-size="11.5" fill="#3b4b62">服务商为精准需求付佣金</text>
+<rect x="225.5" y="164.5" width="207" height="351" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text x="243" y="197" font-size="15" fill="#2a76ad" font-family="Baskerville, Baskervville, Georgia, serif">02</text>
+<text x="269" y="197" font-size="16" fill="#14233a" font-weight="600">服务撮合</text>
+<rect x="235" y="214" width="188" height="66" fill="#f4f7fa" rx="8"/>
+<text x="247" y="236" font-size="11.5" fill="#3b4b62">成交金额的</text>
+<rect x="377" y="223" width="34" height="18" fill="#fbf3e8" rx="9" stroke="#c8873a" stroke-width="1"/>
+<text x="394" y="236" font-size="10.5" fill="#a9691c" font-weight="600" text-anchor="middle">计划</text>
+<text x="247" y="266" fill="#14233a" xml:space="preserve">
+<tspan font-family="Baskerville, Baskervville, Georgia, serif" font-size="27">10%</tspan>
+</text>
+<text x="243" y="306" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">谁付费</text>
+<text x="243" y="326" font-size="12" fill="#14233a" font-weight="500">认证、商标、报关物流、</text>
+<text x="243" y="345" font-size="12" fill="#14233a" font-weight="500">本地注册等服务商</text>
+<text x="243" y="374" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">买到什么</text>
+<text x="243" y="394" font-size="12" fill="#14233a" font-weight="600">需求明确的客户</text>
+<text x="243" y="413" font-size="12" fill="#3b4b62">卖家在计划里走到某项任务，</text>
+<text x="243" y="432" font-size="12" fill="#3b4b62">主动选择联系服务商</text>
+<line x1="243" y1="482" x2="415" y2="482" stroke="#dfe5ec" stroke-width="1"/>
+<text x="243" y="502" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">启动时间</text>
+<text x="415" y="502" font-size="11.5" fill="#14233a" font-weight="500" text-anchor="end">2027 年二季度</text>
+<line x1="476" y1="158" x2="476" y2="120" stroke="#1d5b86" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M471.8,121.5 L476,114 L480.2,121.5" fill="none" stroke="#1d5b86" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="143" font-size="11.5" fill="#3b4b62">重度卖家订阅专业版</text>
+<rect x="450.5" y="164.5" width="207" height="351" fill="#ffffff" rx="12" stroke="#dfe5ec" stroke-width="1"/>
+<text x="468" y="197" font-size="15" fill="#2a76ad" font-family="Baskerville, Baskervville, Georgia, serif">03</text>
+<text x="494" y="197" font-size="16" fill="#14233a" font-weight="600">专业版订阅</text>
+<rect x="460" y="214" width="188" height="66" fill="#f4f7fa" rx="8"/>
+<text x="472" y="236" font-size="11.5" fill="#3b4b62">每年</text>
+<rect x="602" y="223" width="34" height="18" fill="#fbf3e8" rx="9" stroke="#c8873a" stroke-width="1"/>
+<text x="619" y="236" font-size="10.5" fill="#a9691c" font-weight="600" text-anchor="middle">计划</text>
+<text x="472" y="266" fill="#14233a" xml:space="preserve">
+<tspan font-family="Baskerville, Baskervville, Georgia, serif" font-size="27">999</tspan>
+<tspan font-size="14" font-weight="500"> 元</tspan>
+</text>
+<text x="468" y="306" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">谁付费</text>
+<text x="468" y="326" font-size="12" fill="#14233a" font-weight="500">持续经营的卖家</text>
+<text x="468" y="374" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">买到什么</text>
+<circle cx="471" cy="390" r="1.6" fill="#2a76ad"/>
+<text x="480" y="394" font-size="12" fill="#3b4b62">多品类与多市场对比</text>
+<circle cx="471" cy="409" r="1.6" fill="#2a76ad"/>
+<text x="480" y="413" font-size="12" fill="#3b4b62">完整的联系线索库</text>
+<circle cx="471" cy="428" r="1.6" fill="#2a76ad"/>
+<text x="480" y="432" font-size="12" fill="#3b4b62">法规变更提醒</text>
+<circle cx="471" cy="447" r="1.6" fill="#2a76ad"/>
+<text x="480" y="451" font-size="12" fill="#3b4b62">云端强模型额度</text>
+<circle cx="471" cy="466" r="1.6" fill="#2a76ad"/>
+<text x="480" y="470" font-size="12" fill="#3b4b62">计划导出</text>
+<line x1="468" y1="482" x2="640" y2="482" stroke="#dfe5ec" stroke-width="1"/>
+<text x="468" y="502" font-size="10.5" fill="#6a798f" font-weight="500" letter-spacing="1">启动时间</text>
+<text x="640" y="502" font-size="11.5" fill="#14233a" font-weight="500" text-anchor="end">2027 年二季度</text>
+<path d="M0.5,532 V538 H432.5 V532" fill="none" stroke="#1d5b86" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M450.5,532 V538 H657.5 V532" fill="none" stroke="#98a4b5" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="216.5" y="560" font-size="13" fill="#14233a" font-weight="600" text-anchor="middle">三项收入里有两项不向中小卖家收费</text>
+<text x="554" y="560" font-size="11.5" fill="#6a798f" text-anchor="middle">由持续经营的卖家订阅</text>
+</svg>

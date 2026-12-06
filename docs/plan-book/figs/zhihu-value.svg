@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 271" width="658" height="271">
+<path d="M0 146 H208 V258 a12 12 0 0 1 -12 12 H12 a12 12 0 0 1 -12 -12 Z" fill="#eaf3f9"/>
+<rect x="0" y="0" width="208" height="270" rx="12" fill="none" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="16" y="0" width="28" height="3" rx="0" fill="#1d5b86"/>
+<text x="16" y="27" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#2a76ad" text-anchor="start" letter-spacing="1">01</text>
+<text x="16" y="49" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#14233a" text-anchor="start">想出海的知乎用户</text>
+<line x1="16" y1="62" x2="192" y2="62" stroke="#dfe5ec" stroke-width="1"/>
+<text x="16" y="86" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="600" fill="#98a4b5" text-anchor="start" letter-spacing="1">今天在知乎</text>
+<text x="16" y="107" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#6a798f" text-anchor="start">搜索、翻回答，</text>
+<text x="16" y="126" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#6a798f" text-anchor="start">自己判断哪条和自己有关</text>
+<line x1="0.5" y1="146" x2="207.5" y2="146" stroke="#cfe0ec" stroke-width="1"/>
+<circle cx="176" cy="146" r="11" fill="#fff" stroke="#b9cfe0" stroke-width="1"/>
+<line x1="176" y1="141" x2="176" y2="149.5" stroke="#1d5b86" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M172.4 147.2 l3.6 3.8 l3.6 -3.8" fill="none" stroke="#1d5b86" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="16" y="172" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="600" fill="#1d5b86" text-anchor="start" letter-spacing="1">有了 Marea</text>
+<text x="16" y="194" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>带着产品档案进来，</tspan>
+</text>
+<text x="16" y="213" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>直接看到同一条路线的讨论，</tspan>
+</text>
+<text x="16" y="232" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>并得到</tspan>
+<tspan font-weight="600" fill="#1d5b86">一份计划</tspan>
+</text>
+<path d="M225 146 H433 V258 a12 12 0 0 1 -12 12 H237 a12 12 0 0 1 -12 -12 Z" fill="#eaf3f9"/>
+<rect x="225" y="0" width="208" height="270" rx="12" fill="none" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="241" y="0" width="28" height="3" rx="0" fill="#1d5b86"/>
+<text x="241" y="27" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#2a76ad" text-anchor="start" letter-spacing="1">02</text>
+<text x="241" y="49" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#14233a" text-anchor="start">有出海经验的创作者</text>
+<line x1="241" y1="62" x2="417" y2="62" stroke="#dfe5ec" stroke-width="1"/>
+<text x="241" y="86" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="600" fill="#98a4b5" text-anchor="start" letter-spacing="1">今天在知乎</text>
+<text x="241" y="107" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#6a798f" text-anchor="start">内容被读完即止，</text>
+<text x="241" y="126" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#6a798f" text-anchor="start">或者被 AI 不署名地改写</text>
+<line x1="225.5" y1="146" x2="432.5" y2="146" stroke="#cfe0ec" stroke-width="1"/>
+<circle cx="401" cy="146" r="11" fill="#fff" stroke="#b9cfe0" stroke-width="1"/>
+<line x1="401" y1="141" x2="401" y2="149.5" stroke="#1d5b86" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M397.4 147.2 l3.6 3.8 l3.6 -3.8" fill="none" stroke="#1d5b86" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="241" y="172" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="600" fill="#1d5b86" text-anchor="start" letter-spacing="1">有了 Marea</text>
+<text x="241" y="194" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>每张卡片都有作者名和赞同数，</tspan>
+</text>
+<text x="241" y="213" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan font-weight="600" fill="#1d5b86">链接回原文</tspan>
+<tspan>；</tspan>
+</text>
+<text x="241" y="232" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>AI 的回答把这些内容列为来源</tspan>
+</text>
+<path d="M450 146 H658 V258 a12 12 0 0 1 -12 12 H462 a12 12 0 0 1 -12 -12 Z" fill="#eaf3f9"/>
+<rect x="450" y="0" width="208" height="270" rx="12" fill="none" stroke="#dfe5ec" stroke-width="1"/>
+<rect x="466" y="0" width="28" height="3" rx="0" fill="#1d5b86"/>
+<text x="466" y="27" font-family="PingFang SC, sans-serif" font-size="11.5" font-weight="600" fill="#2a76ad" text-anchor="start" letter-spacing="1">03</text>
+<text x="466" y="49" font-family="PingFang SC, sans-serif" font-size="15" font-weight="600" fill="#14233a" text-anchor="start">知乎平台</text>
+<line x1="466" y1="62" x2="642" y2="62" stroke="#dfe5ec" stroke-width="1"/>
+<text x="466" y="86" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="600" fill="#98a4b5" text-anchor="start" letter-spacing="1">今天在知乎</text>
+<text x="466" y="107" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#6a798f" text-anchor="start">出海是高价值的商业话题，</text>
+<text x="466" y="126" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#6a798f" text-anchor="start">但缺少把内容变成行动的工具</text>
+<line x1="450.5" y1="146" x2="657.5" y2="146" stroke="#cfe0ec" stroke-width="1"/>
+<circle cx="626" cy="146" r="11" fill="#fff" stroke="#b9cfe0" stroke-width="1"/>
+<line x1="626" y1="141" x2="626" y2="149.5" stroke="#1d5b86" stroke-width="1.4" stroke-linecap="round"/>
+<path d="M622.4 147.2 l3.6 3.8 l3.6 -3.8" fill="none" stroke="#1d5b86" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="466" y="172" font-family="PingFang SC, sans-serif" font-size="10.5" font-weight="600" fill="#1d5b86" text-anchor="start" letter-spacing="1">有了 Marea</text>
+<text x="466" y="194" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>一个把社区内容转成</tspan>
+</text>
+<text x="466" y="213" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>决策工具的垂直样板，</tspan>
+</text>
+<text x="466" y="232" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>带来有明确商业身份的用户</tspan>
+</text>
+<text x="466" y="251" font-family="PingFang SC, sans-serif" font-size="12" font-weight="400" fill="#14233a" text-anchor="start">
+<tspan>和</tspan>
+<tspan font-weight="600" fill="#1d5b86">回到原文的访问</tspan>
+</text>
+</svg>
